@@ -5,6 +5,62 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Meet the Members — Our Journey, Our Story</title>
   <link rel="stylesheet" href="../style.css">
+
+  <style>
+    /* Specific typography sizing for Member profiles */
+    .member-name {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.1;
+      margin-top: 4px;
+    }
+
+    .member-position {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent-terracotta);
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+
+    .member-details {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 8px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-tan);
+    }
+
+    .detail-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .detail-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .detail-value {
+      font-size: 13.5px;
+      color: var(--text-dark);
+      line-height: 1.4;
+    }
+
+    .detail-value.handwritten {
+      font-family: "Patrick Hand", cursive, sans-serif;
+      font-size: 18px;
+      color: var(--text-dark);
+      line-height: 1.25;
+    }
+  </style>
 </head>
 <body>
 
@@ -45,25 +101,30 @@
       <article class="member-card">
         <div class="member-tape"></div>
         <div class="member-photo-frame">
-          <img src="" alt="Lawrence O. Lozada">
+          <img src="https://drive.google.com/thumbnail?id=1R92spLXT_I7ciEhdnD_lRMyh1RA5zkB-&sz=w1000" alt="Lawrence O. Lozada">
         </div>
         <div class="member-info">
-          <span class="member-role">Position: None</span>
           <h2 class="member-name">Lawrence O. Lozada</h2>
+          <div class="member-position">Position in Classroom: None</div>
 
           <div class="member-details">
             <div class="detail-row">
-              <span class="detail-label">Nickname & Age</span>
-              <span class="detail-value">"Rens" · 20 years old</span>
+              <span class="detail-label">Nickname</span>
+              <span class="detail-value">Rens</span>
+            </div>
+
+            <div class="detail-row">
+              <span class="detail-label">Age</span>
+              <span class="detail-value">20</span>
             </div>
 
             <div class="detail-row">
               <span class="detail-label">Personal Introduction</span>
-              <span class="detail-value handwritten">"I love art, music, and sleeping."</span>
+              <span class="detail-value handwritten">i love art, music and sleeping</span>
             </div>
 
             <div class="detail-row">
-              <span class="detail-label">Interests / Hobbies / Talent</span>
+              <span class="detail-label">Interest / Hobbies / Talent</span>
               <span class="detail-value">Movies & comics, Cosplaying, Drawing</span>
             </div>
 
@@ -82,28 +143,33 @@
           <img src="" alt="Classmate Name">
         </div>
         <div class="member-info">
-          <span class="member-role">Position: Position / None</span>
-          <h2 class="member-name">Full Name</h2>
+          <h2 class="member-name">Full Name Here</h2>
+          <div class="member-position">Position in Classroom: Position / None</div>
 
           <div class="member-details">
             <div class="detail-row">
-              <span class="detail-label">Nickname & Age</span>
-              <span class="detail-value">"Nickname" · Age</span>
+              <span class="detail-label">Nickname</span>
+              <span class="detail-value">Nickname here</span>
+            </div>
+
+            <div class="detail-row">
+              <span class="detail-label">Age</span>
+              <span class="detail-value">Age here</span>
             </div>
 
             <div class="detail-row">
               <span class="detail-label">Personal Introduction</span>
-              <span class="detail-value handwritten">"Short intro or bio here."</span>
+              <span class="detail-value handwritten">Personal intro here</span>
             </div>
 
             <div class="detail-row">
-              <span class="detail-label">Interests / Hobbies / Talent</span>
-              <span class="detail-value">List of interests, hobbies, or talents</span>
+              <span class="detail-label">Interest / Hobbies / Talent</span>
+              <span class="detail-value">Interests, hobbies, or talents</span>
             </div>
 
             <div class="detail-row">
               <span class="detail-label">Dream</span>
-              <span class="detail-value handwritten">Future career or dream</span>
+              <span class="detail-value handwritten">Dream or aspiration here</span>
             </div>
           </div>
         </div>
