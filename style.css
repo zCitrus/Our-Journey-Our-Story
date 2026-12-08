@@ -1,0 +1,373 @@
+/* --- GOOGLE FONTS (Loaded once for all pages) --- */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=Patrick+Hand&display=swap');
+
+/* --- COLOR PALETTE TOKENS --- */
+:root {
+  --bg-cream: #f5f1e8;
+  --text-dark: #30382f;
+  --text-muted: #74776a;
+  --sage-card: #dfe4d6;
+  --accent-terracotta: #a9583f;
+  --card-white: #fffef9;
+  --border-tan: #dad6ca;
+  --tape-tan: #ded1ae;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* --- STICKY CHAPTER NAVIGATION --- */
+.chapter-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--bg-cream);
+  border-bottom: 1px solid var(--border-tan);
+  padding: 18px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.masthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.masthead-title {
+  font-family: "Patrick Hand", cursive, sans-serif;
+  font-size: 24px;
+}
+
+.masthead-tag {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.chapter-links {
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding-bottom: 4px;
+}
+
+.chapter-links::-webkit-scrollbar {
+  display: none;
+}
+
+.chapter-link {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+.chapter-link:hover,
+.chapter-link.active {
+  color: var(--accent-terracotta);
+}
+
+/* --- JOURNAL CONTAINER --- */
+.container {
+  max-width: 1044px;
+  margin: 0 auto;
+  padding: 56px 24px 80px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+/* --- CHAPTER HEADINGS --- */
+.chapter-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  max-width: 720px;
+}
+
+.chapter-tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-terracotta);
+}
+
+.chapter-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(42px, 6.5vw, 84px);
+  font-weight: 500;
+  line-height: 1.05;
+}
+
+.chapter-subtitle {
+  font-size: 16px;
+}
+
+/* --- TAPED PHOTO CARD (HOME) --- */
+.taped-photo-card {
+  background-color: var(--card-white);
+  padding: 16px;
+  box-shadow: 0 4px 14px rgba(48, 56, 47, 0.12);
+  transform: rotate(-1deg);
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.paper-tape {
+  background-color: var(--tape-tan);
+  opacity: 0.85;
+  height: 26px;
+  width: 90px;
+  position: absolute;
+  top: -12px;
+  left: 42px;
+  transform: rotate(-4deg);
+  z-index: 2;
+}
+
+.photo-wrapper {
+  width: 100%;
+  height: 420px;
+  background-color: var(--sage-card);
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.photo-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-caption {
+  font-family: "Patrick Hand", cursive, sans-serif;
+  font-size: 23px;
+  text-align: center;
+}
+
+/* --- SAGE HIGHLIGHT / WELCOME BANNER --- */
+.welcome-banner {
+  background-color: var(--sage-card);
+  width: 100%;
+  padding: 36px 32px;
+  border-radius: 2px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.banner-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.banner-text {
+  max-width: 780px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* --- HOME CHAPTERS GRID --- */
+.section-headline {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(32px, 4vw, 44px);
+  font-weight: 500;
+  width: 100%;
+  text-align: left;
+}
+
+.chapters-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  width: 100%;
+}
+
+.chapter-card {
+  padding: 24px;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-radius: 2px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chapter-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(48, 56, 47, 0.08);
+}
+
+.card-white { background-color: var(--card-white); }
+.card-sage { background-color: var(--sage-card); }
+
+.card-number {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-terracotta);
+}
+
+.card-heading {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.card-desc {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* --- MEMBERS GRID & POLAROID CARDS --- */
+.members-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 36px 28px;
+  width: 100%;
+}
+
+.member-card {
+  background-color: var(--card-white);
+  padding: 16px 16px 22px 16px;
+  box-shadow: 0 4px 12px rgba(48, 56, 47, 0.08);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.member-card:hover {
+  transform: translateY(-4px) rotate(0deg) !important;
+  box-shadow: 0 8px 20px rgba(48, 56, 47, 0.12);
+}
+
+.member-card:nth-child(even) { transform: rotate(1deg); }
+.member-card:nth-child(odd) { transform: rotate(-1deg); }
+
+.member-tape {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  width: 70px;
+  height: 20px;
+  background-color: var(--tape-tan);
+  opacity: 0.85;
+  z-index: 2;
+}
+
+.member-photo-frame {
+  width: 100%;
+  height: 280px;
+  background-color: var(--sage-card);
+  overflow: hidden;
+}
+
+.member-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.member-role {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-terracotta);
+}
+
+.member-name {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.member-quote {
+  font-family: "Patrick Hand", cursive, sans-serif;
+  font-size: 18px;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+/* --- CLOSING NOTE FOOTER --- */
+.closing-note {
+  width: 100%;
+  border-top: 1px solid var(--border-tan);
+  padding: 48px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 500;
+  max-width: 720px;
+}
+
+.footer-subtitle {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 1024px) {
+  .chapters-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .masthead { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .chapter-nav { padding: 16px 20px; }
+  .container { padding: 40px 16px 60px 16px; gap: 36px; }
+  .photo-wrapper { height: 220px; }
+  .chapters-grid { grid-template-columns: 1fr; }
+  .section-headline { text-align: center; }
+}
