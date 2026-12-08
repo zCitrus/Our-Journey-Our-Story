@@ -7,11 +7,37 @@
   <link rel="stylesheet" href="../style.css">
 
   <style>
-    /* Displays full images (unclipped) while keeping uniform frame dimensions */
-    .chapters-grid .member-photo-frame img,
-    .chapters-grid .photo-wrapper img {
-      object-fit: contain !important;
-      background-color: #ebe6d8; /* subtle matting background behind full photos/certificates */
+    /* --- UNIFORM CERTIFICATES (Same Width & Length for All) --- */
+    .cert-card .photo-wrapper {
+      width: 100% !important;
+      height: 250px !important; /* Uniform length/height for all 3 cards */
+      overflow: hidden !important;
+      border-radius: 4px;
+      box-shadow: 0 4px 14px rgba(48, 56, 47, 0.12);
+    }
+
+    .cert-card .photo-wrapper img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important; /* Fills frame cleanly without squishing or distorting */
+      object-position: center !important;
+      display: block;
+    }
+
+    /* Consistent DL photos */
+    .chapters-grid .member-photo-frame {
+      height: 300px !important;
+      overflow: hidden !important;
+      border-radius: 4px;
+      box-shadow: 0 4px 12px rgba(48, 56, 47, 0.1);
+    }
+
+    .chapters-grid .member-photo-frame img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: center !important;
+      display: block;
     }
   </style>
 </head>
@@ -45,7 +71,7 @@
       <p class="chapter-subtitle">For the big wins, the quiet progress, and everyone who helped us get there.</p>
     </header>
 
-    <!-- 1. INTRAMURAL COMPETITION ACHIEVEMENTS (1 Picture) -->
+    <!-- 1. INTRAMURAL COMPETITION ACHIEVEMENTS -->
     <section class="chapter-card card-white" style="width: 100%; padding: 32px; min-height: auto;">
       <span class="card-number">SPORTS & CULTURE</span>
       <h2 class="card-heading" style="font-size: 30px; margin-bottom: 20px;">Intramural Competition Achievements</h2>
@@ -85,7 +111,7 @@
       </div>
     </section>
 
-    <!-- 2. CONSISTENT DL RECOGNITION (Full photos seen) -->
+    <!-- 2. CONSISTENT DL RECOGNITION -->
     <section style="width: 100%;">
       <div style="text-align: center; margin-bottom: 28px;">
         <span class="card-number">ACADEMIC EXCELLENCE</span>
@@ -100,7 +126,7 @@
         <!-- DL Picture 1: Alyssa Enobio -->
         <article class="member-card" style="transform: rotate(-1deg);">
           <div class="member-tape"></div>
-          <div class="member-photo-frame" style="height: 280px;">
+          <div class="member-photo-frame">
             <img src="https://drive.google.com/thumbnail?id=1Kr_imWd8q6ZPOFI66TIZ1QqYJuJRsgeR&sz=w1000" alt="Enobio, Alyssa - Consistent DL">
           </div>
           <div class="member-info">
@@ -113,7 +139,7 @@
         <!-- DL Picture 2: Llana Gail Gloriba -->
         <article class="member-card" style="transform: rotate(1deg);">
           <div class="member-tape"></div>
-          <div class="member-photo-frame" style="height: 280px;">
+          <div class="member-photo-frame">
             <img src="https://drive.google.com/thumbnail?id=1j0uxD0wZrAMxoS_J3nnwafOcWT1YiHYy&sz=w1000" alt="Gloriba, Llana Gail - Consistent DL">
           </div>
           <div class="member-info">
@@ -126,7 +152,7 @@
         <!-- DL Picture 3: Princess Hannah Diata -->
         <article class="member-card" style="transform: rotate(-1.5deg);">
           <div class="member-tape"></div>
-          <div class="member-photo-frame" style="height: 280px;">
+          <div class="member-photo-frame">
             <img src="https://drive.google.com/thumbnail?id=18ySA-MgUyfrWtN7n9jKEbwfsDE9GoPWT&sz=w1000" alt="Diata, Princess Hannah - Consistent DL">
           </div>
           <div class="member-info">
@@ -139,7 +165,7 @@
       </div>
     </section>
 
-    <!-- 3. SPECIAL CERTIFICATES AWARDED (Full certificates seen) -->
+    <!-- 3. SPECIAL CERTIFICATES AWARDED (Uniform Width & Length) -->
     <section style="width: 100%;">
       <div style="text-align: center; margin-bottom: 28px;">
         <span class="card-number">DISTINCTIONS & LEADERSHIP</span>
@@ -149,10 +175,10 @@
       <div class="chapters-grid">
 
         <!-- Certificate 1: Administrative Legacy Award -->
-        <article class="chapter-card card-white" style="padding: 20px;">
-          <div class="taped-photo-card" style="box-shadow: none; padding: 0; transform: none; margin-bottom: 12px;">
+        <article class="chapter-card card-white cert-card" style="padding: 20px;">
+          <div class="taped-photo-card" style="box-shadow: none; padding: 0; transform: none; margin-bottom: 16px;">
             <div class="paper-tape" style="top: -8px; left: 24px;"></div>
-            <div class="photo-wrapper" style="height: 200px;">
+            <div class="photo-wrapper">
               <img src="https://drive.google.com/thumbnail?id=1EpbrFNFnjV8f_ZVP5OpMML1W1qzeotgN&sz=w1000" alt="Administrative Legacy Award">
             </div>
           </div>
@@ -164,10 +190,10 @@
         </article>
 
         <!-- Certificate 2: Pre-Oral Defense Certificate -->
-        <article class="chapter-card card-sage" style="padding: 20px;">
-          <div class="taped-photo-card" style="box-shadow: none; padding: 0; transform: none; margin-bottom: 12px;">
+        <article class="chapter-card card-sage cert-card" style="padding: 20px;">
+          <div class="taped-photo-card" style="box-shadow: none; padding: 0; transform: none; margin-bottom: 16px;">
             <div class="paper-tape" style="top: -8px; left: 24px;"></div>
-            <div class="photo-wrapper" style="height: 200px;">
+            <div class="photo-wrapper">
               <img src="https://drive.google.com/thumbnail?id=1vNqNHHoRMzkgWI3Bcpyar_Qf4A3lb5Au&sz=w1000" alt="Pre-Oral Defense Certificate">
             </div>
           </div>
@@ -179,10 +205,10 @@
         </article>
 
         <!-- Certificate 3: President Certificate -->
-        <article class="chapter-card card-white" style="padding: 20px;">
-          <div class="taped-photo-card" style="box-shadow: none; padding: 0; transform: none; margin-bottom: 12px;">
+        <article class="chapter-card card-white cert-card" style="padding: 20px;">
+          <div class="taped-photo-card" style="box-shadow: none; padding: 0; transform: none; margin-bottom: 16px;">
             <div class="paper-tape" style="top: -8px; left: 24px;"></div>
-            <div class="photo-wrapper" style="height: 200px;">
+            <div class="photo-wrapper">
               <img src="https://drive.google.com/thumbnail?id=1jJl_Ml7JePYe_SaNV2lwi--GPfnyKGeP&sz=w1000" alt="Ultimate President Certificate">
             </div>
           </div>
