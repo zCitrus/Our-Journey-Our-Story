@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="../style.css">
 
   <style>
-    /* --- VIDEO EMBED STYLES --- */
+    
     .video-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -18,7 +18,7 @@
     .video-wrapper {
       position: relative;
       width: 100%;
-      padding-bottom: 56.25%; /* 16:9 ratio */
+      padding-bottom: 56.25%; 
       height: 0;
       overflow: hidden;
       border-radius: 4px;
@@ -35,7 +35,7 @@
       border: none;
     }
 
-    /* --- 25 PHOTOS COLLAGE WALL --- */
+    
     .photo-wall {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -58,7 +58,7 @@
       z-index: 5;
     }
 
-    /* Natural scrapbook rotation offsets */
+    
     .polaroid-frame:nth-child(2n) { transform: rotate(1deg); }
     .polaroid-frame:nth-child(3n) { transform: rotate(-1.5deg); }
     .polaroid-frame:nth-child(4n) { transform: rotate(1.5deg); }
@@ -96,7 +96,7 @@
 </head>
 <body>
 
-  <!-- STICKY CHAPTER NAVIGATION -->
+  
   <nav class="chapter-nav">
     <div class="masthead">
       <div class="masthead-title">our journey, our story</div>
@@ -114,17 +114,17 @@
     </div>
   </nav>
 
-  <!-- MAIN SPREAD -->
+  
   <main class="container">
 
-    <!-- Chapter Header -->
+    
     <header class="chapter-header">
       <span class="chapter-tag">SECTION BO3DB / CHAPTER 06</span>
       <h1 class="chapter-title">Memories to Keep</h1>
       <p class="chapter-subtitle">The ordinary days that became our favorite stories — candid snapshots, spontaneous laughter, and moments caught on camera.</p>
     </header>
 
-    <!-- ARISTOTLE QUOTE BANNER -->
+    
     <section class="welcome-banner">
       <h2 class="banner-title" style="font-style: italic; font-size: 26px;">
         "Friendship is a single soul dwelling in two bodies."
@@ -132,7 +132,7 @@
       <p class="card-number" style="margin-top: 6px;">— ARISTOTLE</p>
     </section>
 
-    <!-- SECTION MEMORY JOURNAL TEXT -->
+    
     <article class="chapter-card card-white" style="width: 100%; padding: 32px; min-height: auto;">
       <span class="card-number">OUR STORY IN WORDS</span>
       <h2 class="card-heading" style="font-size: 28px; margin-bottom: 12px;">Precious Threads Tying Us Together</h2>
@@ -146,14 +146,12 @@
       </p>
     </article>
 
-    <!-- ==============================================
-         VIDEOS SECTION (5 VIDEOS)
-    =============================================== -->
+    
     <div style="width: 100%;">
       <span class="card-number">MOTION MEMORIES</span>
       <h2 class="card-heading" style="font-size: 30px; margin: 4px 0 20px 0;">Videos in Motion</h2>
 
-      <!-- Video 1: Featured Main Video (Already Linked) -->
+      
       <div class="taped-photo-card" style="transform: none; padding: 16px; margin-bottom: 24px;">
         <div class="paper-tape" style="top: -10px; left: 50%; transform: translateX(-50%) rotate(-1deg);"></div>
         <div class="video-wrapper">
@@ -166,10 +164,10 @@
         </div>
       </div>
 
-      <!-- Videos 2 to 5 Grid -->
+      
       <div class="video-grid">
         
-        <!-- Video 2 -->
+        
         <div class="taped-photo-card" style="padding: 12px; transform: rotate(-0.5deg);">
           <div class="paper-tape" style="top: -8px; left: 24px;"></div>
           <div class="video-wrapper">
@@ -178,7 +176,7 @@
           </div>
         </div>
 
-        <!-- Video 3 -->
+        
         <div class="taped-photo-card" style="padding: 12px; transform: rotate(0.5deg);">
           <div class="paper-tape" style="top: -8px; right: 24px; left: auto;"></div>
           <div class="video-wrapper">
@@ -187,7 +185,7 @@
           </div>
         </div>
 
-        <!-- Video 4 -->
+        
         <div class="taped-photo-card" style="padding: 12px; transform: rotate(0.8deg);">
           <div class="paper-tape" style="top: -8px; left: 24px;"></div>
           <div class="video-wrapper">
@@ -196,7 +194,7 @@
           </div>
         </div>
 
-        <!-- Video 5 -->
+        
         <div class="taped-photo-card" style="padding: 12px; transform: rotate(-0.8deg);">
           <div class="paper-tape" style="top: -8px; right: 24px; left: auto;"></div>
           <div class="video-wrapper">
@@ -207,177 +205,175 @@
       </div>
     </div>
 
-    <!-- ==============================================
-         25 PHOTOS COLLAGE WALL (No captions)
-    =============================================== -->
+    
     <div style="width: 100%;">
       <span class="card-number">SNAPSHOT GALLERY</span>
       <h2 class="card-heading" style="font-size: 30px; margin: 4px 0 20px 0;">Captured Moments</h2>
 
       <div class="photo-wall">
 
-        <!-- Photo 1 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1ny7hqdSUolnOYyzXyVr6iApu1h39AXlm&sz=w1000
                                       " alt="Photo 1"></div>
         </div>
 
-        <!-- Photo 2 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1cK0uppg3tcyImeYaKkd4buToKF2trHj4&sz=w1000
                                       " alt="Photo 2"></div>
         </div>
 
-        <!-- Photo 3 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1eX6lKa-8JzE0NramJQTVxgGSRAo1t17r&sz=w1000
                                       " alt="Photo 3"></div>
         </div>
 
-        <!-- Photo 4 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1DI7S5y6LMk9ICGfH7-GuBaL95CcSAJ7x&sz=w1000
                                       " alt="Photo 4"></div>
         </div>
 
-        <!-- Photo 5 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1Brwv-6UjomKJEvY3SvXaW5dpj4b7htPb&sz=w1000
                                       " alt="Photo 5"></div>
         </div>
 
-        <!-- Photo 6 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1_AMA3SGQdUOCPruZ69om1qw_BOvdY0QY&sz=w1000
                                       " alt="Photo 6"></div>
         </div>
 
-        <!-- Photo 7 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1hRED6djV9mjL3iwMU1Yh2tomtWmx4DOn&sz=w1000
                                       " alt="Photo 7"></div>
         </div>
 
-        <!-- Photo 8 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=11_oR1d8oQJfGnc9byvVwAn1TKLPPbvR5&sz=w1000
                                       " alt="Photo 8"></div>
         </div>
 
-        <!-- Photo 9 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1ju8XIBjzHT6FpOih5S5aCfomVeC1nB8S&sz=w1000
                                       " alt="Photo 9"></div>
         </div>
 
-        <!-- Photo 10 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=15Yh53brWsdJRCAfysHvpETqqGwTRWBET&sz=w1000
                                       " alt="Photo 10"></div>
         </div>
 
-        <!-- Photo 11 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1uNw-EcgSWta3zypViLUD7ERkANC3Bnfm&sz=w1000
                                       " alt="Photo 11"></div>
         </div>
 
-        <!-- Photo 12 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1uA0WUTKz70aSp_-G1OKaPJn4vc29kWOu&sz=w1000
                                       " alt="Photo 12"></div>
         </div>
 
-        <!-- Photo 13 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1d0qdr664PLzoHr19ynobrlraHduc6WCX&sz=w1000
                                       " alt="Photo 13"></div>
         </div>
 
-        <!-- Photo 14 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1dhSQ_bHr2kEh6nypRvWGvgp0eeeFpNsT&sz=w1000
                                       " alt="Photo 14"></div>
         </div>
 
-        <!-- Photo 15 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1carCkjoL072VcxrZjIGjHh4KIiOiMmFb&sz=w1000
                                       " alt="Photo 15"></div>
         </div>
 
-        <!-- Photo 16 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1csI-KGQyVaMR4axPo0c-iDD6vM4_hBlI&sz=w1000
                                       " alt="Photo 16"></div>
         </div>
 
-        <!-- Photo 17 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1ldnaEUIwvvfoNmu0UAKG7UUi8pGnhsfb&sz=w1000
                                       " alt="Photo 17"></div>
         </div>
 
-        <!-- Photo 18 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=13iR_GrYfPiJFMaVToK13-BJhZ5KLrKP7&sz=w1000
                                       " alt="Photo 18"></div>
         </div>
 
-        <!-- Photo 19 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1xj57oGH1N8sEqZ2_ReTZWyemaf8VVVxD&sz=w1000
                                       " alt="Photo 19"></div>
         </div>
 
-        <!-- Photo 20 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1g_2x8Atq64i3zG05NIZ0b9p_xuKkgeSj&sz=w1000
                                       " alt="Photo 20"></div>
         </div>
 
-        <!-- Photo 21 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1TrzEoLfMgRPOitjX7rfW1U7ibAF1wNmo&sz=w1000
                                       " alt="Photo 21"></div>
         </div>
 
-        <!-- Photo 22 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=17QeSMOk97nu1mEdK88exs5Nat3ItXYpQ&sz=w1000
                                       " alt="Photo 22"></div>
         </div>
 
-        <!-- Photo 23 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1TSd_GiL-NkMmdFWu8iCLx1POw0fSQBeu&sz=w1000
                                       " alt="Photo 23"></div>
         </div>
 
-        <!-- Photo 24 -->
+        
         <div class="polaroid-frame">
           <div class="member-tape"></div>
           <div class="polaroid-img"><img src="https://drive.google.com/thumbnail?id=1g7Hvr0GjBLh9zflI8fADgq2snLpUn0t1&sz=w1000
@@ -396,7 +392,7 @@
 
   </main>
 
-  <!-- CLOSING FOOTER -->
+  
   <footer class="closing-note">
     <h2 class="footer-title">Every individual has a story. Together, we create a legacy.</h2>
     <p class="footer-subtitle">MADE OF MEMORIES, HELD TOGETHER BY BO3DB.</p>
