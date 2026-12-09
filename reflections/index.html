@@ -5,9 +5,109 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Reflections — Looking Back, Moving Forward</title>
   <link rel="stylesheet" href="../style.css">
+
+  <style>
+    /* --- REFLECTION CARDS STYLING --- */
+    .reflection-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+      width: 100%;
+    }
+
+    .reflection-card {
+      background-color: var(--card-white);
+      padding: 28px 24px 24px 24px;
+      border-radius: 2px;
+      box-shadow: 0 4px 14px rgba(48, 56, 47, 0.08);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .reflection-card:hover {
+      transform: translateY(-3px) rotate(0deg) !important;
+      box-shadow: 0 8px 20px rgba(48, 56, 47, 0.12);
+    }
+
+    /* Subtle scrapbook angle offsets */
+    .reflection-card:nth-child(even) { transform: rotate(0.6deg); }
+    .reflection-card:nth-child(odd) { transform: rotate(-0.6deg); }
+
+    .reflection-tape {
+      position: absolute;
+      top: -10px;
+      left: 30px;
+      width: 70px;
+      height: 20px;
+      background-color: var(--tape-tan);
+      opacity: 0.85;
+      transform: rotate(-3deg);
+    }
+
+    .reflection-author {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      border-bottom: 1px dashed var(--border-tan);
+      padding-bottom: 12px;
+    }
+
+    .reflection-nickname {
+      font-family: "Patrick Hand", cursive, sans-serif;
+      font-size: 19px;
+      color: var(--accent-terracotta);
+      line-height: 1;
+    }
+
+    .reflection-name {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 26px;
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.15;
+    }
+
+    .reflection-body {
+      font-size: 14.5px;
+      line-height: 1.8;
+      color: var(--text-dark);
+    }
+
+    /* Guiding Prompts List */
+    .prompt-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      text-align: left;
+      margin-top: 14px;
+      width: 100%;
+    }
+
+    .prompt-item {
+      font-size: 13.5px;
+      color: var(--text-dark);
+      background-color: rgba(255, 255, 255, 0.6);
+      padding: 10px 14px;
+      border-radius: 4px;
+      border-left: 3px solid var(--accent-terracotta);
+    }
+
+    @media (max-width: 768px) {
+      .prompt-list {
+        grid-template-columns: 1fr;
+      }
+      .reflection-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
 
+  <!-- STICKY CHAPTER NAVIGATION -->
   <nav class="chapter-nav">
     <div class="masthead">
       <div class="masthead-title">our journey, our story</div>
@@ -25,34 +125,79 @@
     </div>
   </nav>
 
+  <!-- MAIN SPREAD -->
   <main class="container">
+
+    <!-- Chapter Header -->
     <header class="chapter-header">
       <span class="chapter-tag">SECTION BO3DB / CHAPTER 07</span>
       <h1 class="chapter-title">Looking Back, Moving Forward</h1>
-      <p class="chapter-subtitle">A little wiser, a little braver. How our time in Section BO3DB shaped who we are today.</p>
+      <p class="chapter-subtitle">Words from the heart — what we learned, how we grew, and messages to carry into tomorrow.</p>
     </header>
 
-    <div class="chapters-grid">
-      <div class="chapter-card card-white">
-        <span class="card-number">WHAT WE LEARNED</span>
-        <h3 class="card-heading">Growth Through Collaboration</h3>
-        <p class="card-desc">Being part of BO3DB taught us empathy, compromise, and that success is far more rewarding when celebrated as a community.</p>
+    <!-- GUIDING QUESTIONS BANNER -->
+    <section class="welcome-banner">
+      <span class="card-number">REFLECTIONS & MESSAGES</span>
+      <h2 class="banner-title" style="font-size: 26px;">Personal Growth & Shared Memories</h2>
+      
+      <div class="prompt-list">
+        <div class="prompt-item"><strong>1.</strong> What have I learned from being part of this section?</div>
+        <div class="prompt-item"><strong>2.</strong> How have I grown as a student and as an individual?</div>
+        <div class="prompt-item"><strong>3.</strong> What is my most memorable experience with my classmates?</div>
+        <div class="prompt-item"><strong>4.</strong> What message would I like to leave for my section?</div>
       </div>
+    </section>
 
-      <div class="chapter-card card-sage">
-        <span class="card-number">PERSONAL GROWTH</span>
-        <h3 class="card-heading">Becoming Professionals</h3>
-        <p class="card-desc">We learned how to manage deadlines, embrace constructive feedback, and balance academic expectations with genuine self-care.</p>
-      </div>
+    <!-- ==============================================
+         STUDENT REFLECTION CARDS GRID
+    =============================================== -->
+    <section class="reflection-grid">
 
-      <div class="chapter-card card-white">
-        <span class="card-number">A MESSAGE TO BO3DB</span>
-        <h3 class="card-heading">Words of Gratitude</h3>
-        <p class="card-desc">"Thank you for being a safe space to fail, learn, and grow. Every laugh in the hallways made the hard days worthwhile."</p>
-      </div>
-    </div>
+      <!-- Entry 1: Jasmine Anne S. Nobe (Has Nickname) -->
+      <article class="reflection-card">
+        <div class="reflection-tape"></div>
+        <div class="reflection-author">
+          <span class="reflection-nickname">"Jiem"</span>
+          <h2 class="reflection-name">Jasmine Anne S. Nobe</h2>
+        </div>
+        <p class="reflection-body">
+          Being part of this section has taught me the importance of cooperation, respect, and supporting one another. I have grown as a student by becoming more responsible and willing to learn, and I have grown as an individual by becoming more patient and confident. 
+          <br><br>
+          My most memorable experience with my classmates is loud laughter, helping each other, random conversations, comfortable each other, and making enjoyable memories during class activities. I appreciate how their encouragement and friendship helped make our time together meaningful. 
+          <br><br>
+          I hope our section continues to stay connected, support one another, and work toward our goals. Thank you for being part of college journey, create more unforgettable memories, and i wish everyone success and achieve our dreams.
+        </p>
+      </article>
+
+      <!-- Entry 2: Template with Nickname (Duplicate as needed) -->
+      <article class="reflection-card">
+        <div class="reflection-tape"></div>
+        <div class="reflection-author">
+          <span class="reflection-nickname">"Nickname Here"</span>
+          <h2 class="reflection-name">First Name M.I. Surname</h2>
+        </div>
+        <p class="reflection-body">
+          Paste the classmate's answers here answering what they learned, how they grew as a student and individual, their most memorable moments, and their final message to Section BO3DB.
+        </p>
+      </article>
+
+      <!-- Entry 3: Template WITHOUT Nickname (For students who don't have one) -->
+      <article class="reflection-card">
+        <div class="reflection-tape"></div>
+        <div class="reflection-author">
+          <!-- Notice: No nickname span needed here! -->
+          <h2 class="reflection-name">First Name M.I. Surname</h2>
+        </div>
+        <p class="reflection-body">
+          Paste the reflection here for students who don't have a nickname.
+        </p>
+      </article>
+
+    </section>
+
   </main>
 
+  <!-- CLOSING FOOTER -->
   <footer class="closing-note">
     <h2 class="footer-title">Every individual has a story. Together, we create a legacy.</h2>
     <p class="footer-subtitle">MADE OF MEMORIES, HELD TOGETHER BY BO3DB.</p>
