@@ -5,9 +5,103 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Our Projects — Creating Memories Together</title>
   <link rel="stylesheet" href="../style.css">
+
+  <style>
+    /* --- CUSTOM PROJECT LAYOUT MECHANICS --- */
+
+    /* Shared Photo Frame Aesthetics */
+    .project-photo {
+      width: 100%;
+      background-color: #ebe6d8;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(48, 56, 47, 0.12);
+      display: block;
+    }
+
+    .project-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    /* Mechanic 1: 2-Photo Duo Spread */
+    .duo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 16px;
+    }
+
+    /* Mechanic 2: 4-Photo 2x2 Album Grid */
+    .quad-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    /* Mechanic 3: 3-Photo Triptych Grid */
+    .trio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 16px;
+    }
+
+    /* Mechanic 4: Hero Centerpiece + 4-Photo Strip */
+    .hero-layout {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-top: 16px;
+      width: 100%;
+    }
+
+    .hero-photo-frame {
+      width: 100%;
+      height: 380px;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(48, 56, 47, 0.15);
+      background-color: #ebe6d8;
+    }
+
+    .hero-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .candid-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    /* Responsive adjustments for phones */
+    @media (max-width: 768px) {
+      .duo-grid,
+      .trio-grid {
+        grid-template-columns: 1fr;
+      }
+      .quad-grid,
+      .candid-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero-photo-frame {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
 <body>
 
+  <!-- STICKY CHAPTER NAVIGATION -->
   <nav class="chapter-nav">
     <div class="masthead">
       <div class="masthead-title">our journey, our story</div>
@@ -25,34 +119,219 @@
     </div>
   </nav>
 
+  <!-- MAIN PROJECTS SPREAD -->
   <main class="container">
+
+    <!-- Chapter Header -->
     <header class="chapter-header">
       <span class="chapter-tag">SECTION BO3DB / CHAPTER 05</span>
-      <h1 class="chapter-title">Creating Memories Together</h1>
-      <p class="chapter-subtitle">Ideas that came alive through shared planning, teamwork, and collective dedication.</p>
+      <h1 class="chapter-title">Our Projects and Activities</h1>
+      <p class="chapter-subtitle">Creating memories together through heritage, practical learning, professionalism, and passionate performances.</p>
     </header>
 
-    <div class="chapters-grid">
-      <div class="chapter-card card-white">
-        <span class="card-number">COLLABORATIVE WORK</span>
-        <h3 class="card-heading">Section Research & Output</h3>
-        <p class="card-desc">A major team endeavor where members brainstormed, collected data, and synthesized findings into a high-impact final paper.</p>
-      </div>
+    <!-- ==============================================
+         SECTION 1: DANCING FOLKDANCE (2 Pictures)
+         Mechanic: Duo Taped Polaroid Spread
+    =============================================== -->
+    <section class="chapter-card card-white" style="width: 100%; padding: 32px; min-height: auto;">
+      <span class="card-number">HERITAGE & CULTURE</span>
+      <h2 class="card-heading" style="font-size: 30px; margin-bottom: 8px;">Dancing Folkdance</h2>
+      <p class="card-desc" style="font-size: 15px; line-height: 1.75; margin-bottom: 20px;">
+        We were proud to demonstrate the lively folk dances from Luzon as we continued to keep our culture alive by performing every dance and rhythm we displayed. Our culture of dancing showed us that heritage was not something that is only shown off by steps, but more so by being proud of it, by keeping it in our hearts and our culture alive.
+      </p>
 
-      <div class="chapter-card card-sage">
-        <span class="card-number">EVENTS & ADVOCACY</span>
-        <h3 class="card-heading">Community & Class Initiatives</h3>
-        <p class="card-desc">Volunteering and participating in university outreach programs, demonstrating our dedication beyond the classroom.</p>
-      </div>
+      <div class="duo-grid">
+        <!-- Folkdance Photo 1 -->
+        <div class="taped-photo-card" style="transform: rotate(-1.5deg);">
+          <div class="paper-tape"></div>
+          <div class="project-photo" style="height: 300px;">
+            <img src="" alt="Folkdance Performance 1">
+          </div>
+          <p class="photo-caption">Lively steps from Luzon.</p>
+        </div>
 
-      <div class="chapter-card card-white">
-        <span class="card-number">CREATIVE SHOWCASE</span>
-        <h3 class="card-heading">Digital Scrapbook Build</h3>
-        <p class="card-desc">Designing and publishing this very website to document every memory, reflection, and milestone of Section BO3DB.</p>
+        <!-- Folkdance Photo 2 -->
+        <div class="taped-photo-card" style="transform: rotate(1.5deg);">
+          <div class="paper-tape" style="left: auto; right: 30px; transform: rotate(3deg);"></div>
+          <div class="project-photo" style="height: 300px;">
+            <img src="" alt="Folkdance Performance 2">
+          </div>
+          <p class="photo-caption">Keeping our heritage in our hearts.</p>
+        </div>
       </div>
-    </div>
+    </section>
+
+    <!-- ==============================================
+         SECTION 2: DEPARTMENT WEEK & WORKSHOPS (4 Images)
+         Mechanic: 2x2 Photo Album Grid
+    =============================================== -->
+    <section class="chapter-card card-sage" style="width: 100%; padding: 32px; min-height: auto;">
+      <span class="card-number">LEARNING & SKILLS</span>
+      <h2 class="card-heading" style="font-size: 30px; margin-bottom: 8px;">Department Week and Workshops</h2>
+      <p class="card-desc" style="font-size: 15px; line-height: 1.75; margin-bottom: 20px;">
+        We also celebrated our Department Week through engaging and insightful workshops filled with new knowledge, experiences, and friendships. We were able to gain valuable lessons, practical skills, and a whole lot of experiences during the workshop events. They provided us with experiences and lessons that will last forever.
+      </p>
+
+      <div class="quad-grid">
+        <!-- Workshop Photo 1 -->
+        <div class="member-card" style="padding: 12px; transform: rotate(-0.5deg);">
+          <div class="member-tape"></div>
+          <div class="project-photo" style="height: 220px;">
+            <img src="" alt="Workshop Moment 1">
+          </div>
+          <p class="member-quote" style="text-align: center; margin-top: 6px;">Engaging discussions.</p>
+        </div>
+
+        <!-- Workshop Photo 2 -->
+        <div class="member-card" style="padding: 12px; transform: rotate(0.5deg);">
+          <div class="member-tape"></div>
+          <div class="project-photo" style="height: 220px;">
+            <img src="" alt="Workshop Moment 2">
+          </div>
+          <p class="member-quote" style="text-align: center; margin-top: 6px;">Practical skills gained.</p>
+        </div>
+
+        <!-- Workshop Photo 3 -->
+        <div class="member-card" style="padding: 12px; transform: rotate(1deg);">
+          <div class="member-tape"></div>
+          <div class="project-photo" style="height: 220px;">
+            <img src="" alt="Workshop Moment 3">
+          </div>
+          <p class="member-quote" style="text-align: center; margin-top: 6px;">Collaborating together.</p>
+        </div>
+
+        <!-- Workshop Photo 4 -->
+        <div class="member-card" style="padding: 12px; transform: rotate(-1deg);">
+          <div class="member-tape"></div>
+          <div class="project-photo" style="height: 220px;">
+            <img src="" alt="Workshop Moment 4">
+          </div>
+          <p class="member-quote" style="text-align: center; margin-top: 6px;">Lessons that will last.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================
+         SECTION 3: PROFESSIONAL ACTIVITIES (3 Pictures)
+         Mechanic: 3-Photo Triptych Showcase
+    =============================================== -->
+    <section class="chapter-card card-white" style="width: 100%; padding: 32px; min-height: auto;">
+      <span class="card-number">TOTAL QUALITY MANAGEMENT</span>
+      <h2 class="card-heading" style="font-size: 30px; margin-bottom: 8px;">Professional Activities</h2>
+      <p class="card-desc" style="font-size: 15px; line-height: 1.75; margin-bottom: 20px;">
+        In addition, we engaged in our TQM activities while dressed professionally— a small change that brought us a lesson about dignity, readiness, and professionalism. It wasn’t merely about looking good while being dressed properly—it was about being respectful, prepared, and focused, while dressed professionally.
+      </p>
+
+      <div class="trio-grid">
+        <!-- Professional Photo 1 -->
+        <div class="member-card" style="transform: rotate(-1deg);">
+          <div class="member-tape"></div>
+          <div class="project-photo" style="height: 320px;">
+            <img src="" alt="TQM Activity 1">
+          </div>
+          <div class="member-info">
+            <span class="member-role">Readiness & Dignity</span>
+            <p class="member-quote">"Dressed for the goals ahead."</p>
+          </div>
+        </div>
+
+        <!-- Professional Photo 2 -->
+        <div class="member-card" style="transform: rotate(0.5deg);">
+          <div class="member-tape"></div>
+          <div class="project-photo" style="height: 320px;">
+            <img src="" alt="TQM Activity 2">
+          </div>
+          <div class="member-info">
+            <span class="member-role">Executive Poise</span>
+            <p class="member-quote">"Respectful and focused."</p>
+          </div>
+        </div>
+
+        <!-- Professional Photo 3 -->
+        <div class="member-card" style="transform: rotate(-1.5deg);">
+          <div class="member-tape"></div>
+          <div class="project-photo" style="height: 320px;">
+            <img src="" alt="TQM Activity 3">
+          </div>
+          <div class="member-info">
+            <span class="member-role">Future Professionals</span>
+            <p class="member-quote">"Taking our first big steps."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================
+         SECTION 4: CULMINATING ACTIVITY (5 Pictures)
+         Mechanic: 1 Grand Hero Photo + 4 Candid Polaroids
+    =============================================== -->
+    <section class="chapter-card card-sage" style="width: 100%; padding: 32px; min-height: auto;">
+      <span class="card-number">THE GRAND FINALE</span>
+      <h2 class="card-heading" style="font-size: 30px; margin-bottom: 8px;">Culminating Activity</h2>
+      <p class="card-desc" style="font-size: 15px; line-height: 1.75; margin-bottom: 20px;">
+        Finally, we completed our Culminating Activity with lots of passion. We gave our all in our performance and grew not only as students, but as one large family. In essence, this was not all about perfection but rather about giving it our best shot.
+      </p>
+
+      <div class="hero-layout">
+        <!-- 1 Grand Hero Photo (The Main Group Performance) -->
+        <div class="taped-photo-card" style="transform: none; padding: 14px;">
+          <div class="paper-tape" style="top: -10px; left: 50%; transform: translateX(-50%) rotate(-1deg);"></div>
+          <div class="hero-photo-frame">
+            <img src="" alt="Culminating Activity Main Performance">
+          </div>
+          <p class="photo-caption" style="font-size: 21px; margin-top: 6px;">
+            Giving it our all: Not about perfection, but about our best shot.
+          </p>
+        </div>
+
+        <!-- 4 Candid Polaroids Strip Beneath -->
+        <div class="candid-strip">
+          <!-- Candid 1 -->
+          <div class="member-card" style="padding: 10px; transform: rotate(-1deg);">
+            <div class="project-photo" style="height: 170px;">
+              <img src="" alt="Culminating Candid 1">
+            </div>
+            <p class="member-quote" style="font-size: 14px; text-align: center; margin-top: 6px;">Pre-stage energy</p>
+          </div>
+
+          <!-- Candid 2 -->
+          <div class="member-card" style="padding: 10px; transform: rotate(1deg);">
+            <div class="project-photo" style="height: 170px;">
+              <img src="" alt="Culminating Candid 2">
+            </div>
+            <p class="member-quote" style="font-size: 14px; text-align: center; margin-top: 6px;">Behind the scenes</p>
+          </div>
+
+          <!-- Candid 3 -->
+          <div class="member-card" style="padding: 10px; transform: rotate(-0.5deg);">
+            <div class="project-photo" style="height: 170px;">
+              <img src="" alt="Culminating Candid 3">
+            </div>
+            <p class="member-quote" style="font-size: 14px; text-align: center; margin-top: 6px;">Shared rhythm</p>
+          </div>
+
+          <!-- Candid 4 -->
+          <div class="member-card" style="padding: 10px; transform: rotate(1.5deg);">
+            <div class="project-photo" style="height: 170px;">
+              <img src="" alt="Culminating Candid 4">
+            </div>
+            <p class="member-quote" style="font-size: 14px; text-align: center; margin-top: 6px;">One large family</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION CLOSING REFLECTION -->
+    <section class="welcome-banner">
+      <span class="card-number">TOGETHER IN ACTION</span>
+      <h2 class="banner-title" style="font-style: italic; font-size: 26px;">
+        "We grew not only as students, but as one large family."
+      </h2>
+    </section>
+
   </main>
 
+  <!-- CLOSING FOOTER -->
   <footer class="closing-note">
     <h2 class="footer-title">Every individual has a story. Together, we create a legacy.</h2>
     <p class="footer-subtitle">MADE OF MEMORIES, HELD TOGETHER BY BO3DB.</p>
