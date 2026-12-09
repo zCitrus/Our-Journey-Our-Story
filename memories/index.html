@@ -5,9 +5,49 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Memories — Memories to Keep</title>
   <link rel="stylesheet" href="../style.css">
+
+  <style>
+    /* Responsive 16:9 Video Embed Container */
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; /* 16:9 aspect ratio */
+      height: 0;
+      overflow: hidden;
+      border-radius: 4px;
+      background-color: #1a1e19;
+      box-shadow: 0 4px 14px rgba(48, 56, 47, 0.15);
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .memory-photo {
+      width: 100%;
+      height: 260px;
+      background-color: #ebe6d8;
+      overflow: hidden;
+      border-radius: 2px;
+    }
+
+    .memory-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+  </style>
 </head>
 <body>
 
+  <!-- STICKY CHAPTER NAVIGATION -->
   <nav class="chapter-nav">
     <div class="masthead">
       <div class="masthead-title">our journey, our story</div>
@@ -25,53 +65,139 @@
     </div>
   </nav>
 
+  <!-- MAIN SPREAD -->
   <main class="container">
+
+    <!-- Chapter Header -->
     <header class="chapter-header">
       <span class="chapter-tag">SECTION BO3DB / CHAPTER 06</span>
       <h1 class="chapter-title">Memories to Keep</h1>
-      <p class="chapter-subtitle">The spontaneous snapshots, casual breaks, and funny moments that became our favorite stories.</p>
+      <p class="chapter-subtitle">The ordinary days that became our favorite stories — candid snapshots, spontaneous laughter, and moments caught on camera.</p>
     </header>
 
-    <!-- Polaroid Moments Gallery -->
+    <!-- ==============================================
+         1. FEATURED VIDEO: GOOGLE DRIVE EMBED
+    =============================================== -->
+    <section class="taped-photo-card" style="transform: rotate(-0.5deg); padding: 18px; width: 100%;">
+      <div class="paper-tape" style="top: -12px; left: 50%; transform: translateX(-50%) rotate(-1deg);"></div>
+      
+      <!-- Video Player Frame -->
+      <div class="video-wrapper">
+        <!-- PASTE YOUR GOOGLE DRIVE VIDEO ID BELOW IN PLACE OF 'YOUR_GOOGLE_DRIVE_VIDEO_ID' -->
+        <iframe 
+          src="https://drive.google.com/file/d/YOUR_GOOGLE_DRIVE_VIDEO_ID/preview" 
+          allow="autoplay; encrypted-media" 
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p class="photo-caption" style="margin-top: 10px;">
+        Unfiltered moments: Our journey in motion.
+      </p>
+    </section>
+
+    <!-- Highlight Banner -->
+    <section class="welcome-banner">
+      <span class="card-number">SNAPSHOTS OF TIME</span>
+      <h2 class="banner-title" style="font-style: italic;">
+        "We didn't realize we were making memories; we just knew we were having fun."
+      </h2>
+    </section>
+
+    <!-- ==============================================
+         2. CLASSROOM & CANDID SNAPSHOTS GRID
+    =============================================== -->
     <section class="members-grid">
+
+      <!-- Memory 1 -->
       <article class="member-card">
         <div class="member-tape"></div>
-        <div class="member-photo-frame">
-          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&auto=format&fit=crop&q=80" alt="Memory snapshot">
+        <div class="memory-photo">
+          <!-- Photo 1 URL -->
+          <img src="" alt="Classroom Banter and Laughter">
         </div>
         <div class="member-info">
-          <span class="member-role">Classroom Moments</span>
-          <h2 class="member-name">Study Hall Banter</h2>
+          <span class="member-role">Daily Life</span>
+          <h3 class="member-name" style="font-size: 22px;">Study Hall Banter</h3>
           <p class="member-quote">"Turning stressful exam reviews into laughter sessions."</p>
         </div>
       </article>
 
-      <article class="member-card">
+      <!-- Memory 2 -->
+      <article class="member-card" style="transform: rotate(1deg);">
         <div class="member-tape"></div>
-        <div class="member-photo-frame">
-          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600&auto=format&fit=crop&q=80" alt="Memory snapshot">
+        <div class="memory-photo">
+          <!-- Photo 2 URL -->
+          <img src="" alt="Lunch Breaks and Food Trips">
+        </div>
+        <div class="member-info">
+          <span class="member-role">Campus Routine</span>
+          <h3 class="member-name" style="font-size: 22px;">Lunchtime Debates</h3>
+          <p class="member-quote">"Debating where to eat was our biggest daily group task."</p>
+        </div>
+      </article>
+
+      <!-- Memory 3 -->
+      <article class="member-card" style="transform: rotate(-1.5deg);">
+        <div class="member-tape"></div>
+        <div class="memory-photo">
+          <!-- Photo 3 URL -->
+          <img src="" alt="Celebrations and Milestone">
         </div>
         <div class="member-info">
           <span class="member-role">Celebrations</span>
-          <h2 class="member-name">Semester End Party</h2>
+          <h3 class="member-name" style="font-size: 22px;">Semester End</h3>
           <p class="member-quote">"Celebrating another chapter closed, together."</p>
         </div>
       </article>
 
-      <article class="member-card">
+      <!-- Memory 4 -->
+      <article class="member-card" style="transform: rotate(0.5deg);">
         <div class="member-tape"></div>
-        <div class="member-photo-frame">
-          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&auto=format&fit=crop&q=80" alt="Memory snapshot">
+        <div class="memory-photo">
+          <!-- Photo 4 URL -->
+          <img src="" alt="Spontaneous Candid Moment">
         </div>
         <div class="member-info">
-          <span class="member-role">Campus Routine</span>
-          <h2 class="member-name">Post-Class Dinners</h2>
-          <p class="member-quote">"Debating where to eat was our biggest daily group task."</p>
+          <span class="member-role">Unscripted</span>
+          <h3 class="member-name" style="font-size: 22px;">Caught Off Guard</h3>
+          <p class="member-quote">"The best stories are always the unplanned ones."</p>
         </div>
       </article>
+
+      <!-- Memory 5 -->
+      <article class="member-card" style="transform: rotate(-1deg);">
+        <div class="member-tape"></div>
+        <div class="memory-photo">
+          <!-- Photo 5 URL -->
+          <img src="" alt="Before Presentation Rush">
+        </div>
+        <div class="member-info">
+          <span class="member-role">Behind The Scenes</span>
+          <h3 class="member-name" style="font-size: 22px;">Pre-Stage Pep Talks</h3>
+          <p class="member-quote">"Calming each other's nerves right before presentation time."</p>
+        </div>
+      </article>
+
+      <!-- Memory 6 -->
+      <article class="member-card" style="transform: rotate(1.5deg);">
+        <div class="member-tape"></div>
+        <div class="memory-photo">
+          <!-- Photo 6 URL -->
+          <img src="" alt="Field Trips and Outdoor Adventures">
+        </div>
+        <div class="member-info">
+          <span class="member-role">Events & Trips</span>
+          <h3 class="member-name" style="font-size: 22px;">Beyond The Classroom</h3>
+          <p class="member-quote">"Exploring, walking, and sharing stories after class."</p>
+        </div>
+      </article>
+
     </section>
+
   </main>
 
+  <!-- CLOSING FOOTER -->
   <footer class="closing-note">
     <h2 class="footer-title">Every individual has a story. Together, we create a legacy.</h2>
     <p class="footer-subtitle">MADE OF MEMORIES, HELD TOGETHER BY BO3DB.</p>
