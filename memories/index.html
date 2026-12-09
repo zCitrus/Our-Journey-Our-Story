@@ -7,16 +7,23 @@
   <link rel="stylesheet" href="../style.css">
 
   <style>
-    /* Responsive 16:9 Video Embed Container */
+    /* --- VIDEO EMBED STYLES --- */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      width: 100%;
+    }
+
     .video-wrapper {
       position: relative;
       width: 100%;
-      padding-bottom: 56.25%; /* 16:9 aspect ratio */
+      padding-bottom: 56.25%; /* 16:9 ratio */
       height: 0;
       overflow: hidden;
       border-radius: 4px;
       background-color: #1a1e19;
-      box-shadow: 0 4px 14px rgba(48, 56, 47, 0.15);
+      box-shadow: 0 4px 14px rgba(48, 56, 47, 0.12);
     }
 
     .video-wrapper iframe {
@@ -28,20 +35,62 @@
       border: none;
     }
 
-    .memory-photo {
+    /* --- 25 PHOTOS COLLAGE WALL --- */
+    .photo-wall {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
       width: 100%;
-      height: 260px;
-      background-color: #ebe6d8;
+    }
+
+    .polaroid-frame {
+      background-color: var(--card-white);
+      padding: 12px 12px 16px 12px;
+      box-shadow: 0 4px 12px rgba(48, 56, 47, 0.08);
+      position: relative;
+      border-radius: 2px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .polaroid-frame:hover {
+      transform: translateY(-4px) rotate(0deg) !important;
+      box-shadow: 0 8px 18px rgba(48, 56, 47, 0.14);
+      z-index: 5;
+    }
+
+    /* Natural scrapbook rotation offsets */
+    .polaroid-frame:nth-child(2n) { transform: rotate(1deg); }
+    .polaroid-frame:nth-child(3n) { transform: rotate(-1.5deg); }
+    .polaroid-frame:nth-child(4n) { transform: rotate(1.5deg); }
+    .polaroid-frame:nth-child(5n) { transform: rotate(-1deg); }
+
+    .polaroid-img {
+      width: 100%;
+      height: 220px;
+      background-color: var(--sage-card);
       overflow: hidden;
       border-radius: 2px;
     }
 
-    .memory-photo img {
+    .polaroid-img img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       object-position: center;
       display: block;
+    }
+
+    @media (max-width: 768px) {
+      .video-grid {
+        grid-template-columns: 1fr;
+      }
+      .photo-wall {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+      .polaroid-img {
+        height: 160px;
+      }
     }
   </style>
 </head>
@@ -75,125 +124,246 @@
       <p class="chapter-subtitle">The ordinary days that became our favorite stories — candid snapshots, spontaneous laughter, and moments caught on camera.</p>
     </header>
 
-    <!-- ==============================================
-         1. FEATURED VIDEO: GOOGLE DRIVE EMBED
-    =============================================== -->
-    <section class="taped-photo-card" style="transform: rotate(-0.5deg); padding: 18px; width: 100%;">
-      <div class="paper-tape" style="top: -12px; left: 50%; transform: translateX(-50%) rotate(-1deg);"></div>
+    <!-- ARISTOTLE QUOTE BANNER -->
+    <section class="welcome-banner">
+      <h2 class="banner-title" style="font-style: italic; font-size: 26px;">
+        "Friendship is a single soul dwelling in two bodies."
+      </h2>
+      <p class="card-number" style="margin-top: 6px;">— ARISTOTLE</p>
+    </section>
+
+    <!-- SECTION MEMORY JOURNAL TEXT -->
+    <article class="chapter-card card-white" style="width: 100%; padding: 32px; min-height: auto;">
+      <span class="card-number">OUR STORY IN WORDS</span>
+      <h2 class="card-heading" style="font-size: 28px; margin-bottom: 12px;">Precious Threads Tying Us Together</h2>
       
-      <!-- Video Player Frame -->
-      <div class="video-wrapper">
-        <!-- PASTE YOUR GOOGLE DRIVE VIDEO ID BELOW IN PLACE OF 'YOUR_GOOGLE_DRIVE_VIDEO_ID' -->
-        <iframe 
-          src="https://drive.google.com/file/d/1ah288PaGFx3-0HBBnS9LEHNbM9x9YViU/preview" 
-          allow="autoplay; encrypted-media" 
-          allowfullscreen>
-        </iframe>
+      <p class="card-desc" style="font-size: 15px; line-height: 1.8; margin-bottom: 16px;">
+        As our trip goes on, the connection between us gets deeper and stronger each day. Every memory we have made together from our lively morning meetups before the classes, to the quick shared snacks during short breaks, the laughter that echoed through our classroom during group work and even the quiet moments when we simply stood by one another—becomes a precious thread tying our hearts together.
+      </p>
+
+      <p class="card-desc" style="font-size: 15px; line-height: 1.8;">
+        We have faced many hard things as one section: tough deadlines, scary presentations and days when things felt heavier than we expected. Through it all, we stood firm, lifted each other up and never once left anyone behind. At first, we worried we might not really fit together, coming as we did from sections and different paths. But we found something what holds us together is not where we came from it is the real care we have for one another and a love so true that it turned a group of strangers into family.
+      </p>
+    </article>
+
+    <!-- ==============================================
+         VIDEOS SECTION (5 VIDEOS)
+    =============================================== -->
+    <div style="width: 100%;">
+      <span class="card-number">MOTION MEMORIES</span>
+      <h2 class="card-heading" style="font-size: 30px; margin: 4px 0 20px 0;">Videos in Motion</h2>
+
+      <!-- Video 1: Featured Main Video (Already Linked) -->
+      <div class="taped-photo-card" style="transform: none; padding: 16px; margin-bottom: 24px;">
+        <div class="paper-tape" style="top: -10px; left: 50%; transform: translateX(-50%) rotate(-1deg);"></div>
+        <div class="video-wrapper">
+          <iframe 
+            src="https://drive.google.com/file/d/1ah288PaGFx3-0HBBnS9LEHNbM9x9YViU/preview" 
+            allow="autoplay; encrypted-media" 
+            allowfullscreen>
+          </iframe>
+        </div>
       </div>
 
-      <p class="photo-caption" style="margin-top: 10px;">
-        Unfiltered moments: Our journey in motion.
-      </p>
-    </section>
+      <!-- Videos 2 to 5 Grid -->
+      <div class="video-grid">
+        
+        <!-- Video 2 -->
+        <div class="taped-photo-card" style="padding: 12px; transform: rotate(-0.5deg);">
+          <div class="paper-tape" style="top: -8px; left: 24px;"></div>
+          <div class="video-wrapper">
+            <iframe src="https://drive.google.com/file/d/YOUR_VIDEO_ID_2/preview" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+        </div>
 
-    <!-- Highlight Banner -->
-    <section class="welcome-banner">
-      <span class="card-number">SNAPSHOTS OF TIME</span>
-      <h2 class="banner-title" style="font-style: italic;">
-        "We didn't realize we were making memories; we just knew we were having fun."
-      </h2>
-    </section>
+        <!-- Video 3 -->
+        <div class="taped-photo-card" style="padding: 12px; transform: rotate(0.5deg);">
+          <div class="paper-tape" style="top: -8px; right: 24px; left: auto;"></div>
+          <div class="video-wrapper">
+            <iframe src="https://drive.google.com/file/d/YOUR_VIDEO_ID_3/preview" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <!-- Video 4 -->
+        <div class="taped-photo-card" style="padding: 12px; transform: rotate(0.8deg);">
+          <div class="paper-tape" style="top: -8px; left: 24px;"></div>
+          <div class="video-wrapper">
+            <iframe src="https://drive.google.com/file/d/YOUR_VIDEO_ID_4/preview" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <!-- Video 5 -->
+        <div class="taped-photo-card" style="padding: 12px; transform: rotate(-0.8deg);">
+          <div class="paper-tape" style="top: -8px; right: 24px; left: auto;"></div>
+          <div class="video-wrapper">
+            <iframe src="https://drive.google.com/file/d/YOUR_VIDEO_ID_5/preview" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
 
     <!-- ==============================================
-         2. CLASSROOM & CANDID SNAPSHOTS GRID
+         25 PHOTOS COLLAGE WALL (No captions)
     =============================================== -->
-    <section class="members-grid">
+    <div style="width: 100%;">
+      <span class="card-number">SNAPSHOT GALLERY</span>
+      <h2 class="card-heading" style="font-size: 30px; margin: 4px 0 20px 0;">Captured Moments</h2>
 
-      <!-- Memory 1 -->
-      <article class="member-card">
-        <div class="member-tape"></div>
-        <div class="memory-photo">
-          <!-- Photo 1 URL -->
-          <img src="" alt="Classroom Banter and Laughter">
-        </div>
-        <div class="member-info">
-          <span class="member-role">Daily Life</span>
-          <h3 class="member-name" style="font-size: 22px;">Study Hall Banter</h3>
-          <p class="member-quote">"Turning stressful exam reviews into laughter sessions."</p>
-        </div>
-      </article>
+      <div class="photo-wall">
 
-      <!-- Memory 2 -->
-      <article class="member-card" style="transform: rotate(1deg);">
-        <div class="member-tape"></div>
-        <div class="memory-photo">
-          <!-- Photo 2 URL -->
-          <img src="" alt="Lunch Breaks and Food Trips">
+        <!-- Photo 1 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 1"></div>
         </div>
-        <div class="member-info">
-          <span class="member-role">Campus Routine</span>
-          <h3 class="member-name" style="font-size: 22px;">Lunchtime Debates</h3>
-          <p class="member-quote">"Debating where to eat was our biggest daily group task."</p>
-        </div>
-      </article>
 
-      <!-- Memory 3 -->
-      <article class="member-card" style="transform: rotate(-1.5deg);">
-        <div class="member-tape"></div>
-        <div class="memory-photo">
-          <!-- Photo 3 URL -->
-          <img src="" alt="Celebrations and Milestone">
+        <!-- Photo 2 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 2"></div>
         </div>
-        <div class="member-info">
-          <span class="member-role">Celebrations</span>
-          <h3 class="member-name" style="font-size: 22px;">Semester End</h3>
-          <p class="member-quote">"Celebrating another chapter closed, together."</p>
-        </div>
-      </article>
 
-      <!-- Memory 4 -->
-      <article class="member-card" style="transform: rotate(0.5deg);">
-        <div class="member-tape"></div>
-        <div class="memory-photo">
-          <!-- Photo 4 URL -->
-          <img src="" alt="Spontaneous Candid Moment">
+        <!-- Photo 3 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 3"></div>
         </div>
-        <div class="member-info">
-          <span class="member-role">Unscripted</span>
-          <h3 class="member-name" style="font-size: 22px;">Caught Off Guard</h3>
-          <p class="member-quote">"The best stories are always the unplanned ones."</p>
-        </div>
-      </article>
 
-      <!-- Memory 5 -->
-      <article class="member-card" style="transform: rotate(-1deg);">
-        <div class="member-tape"></div>
-        <div class="memory-photo">
-          <!-- Photo 5 URL -->
-          <img src="" alt="Before Presentation Rush">
+        <!-- Photo 4 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 4"></div>
         </div>
-        <div class="member-info">
-          <span class="member-role">Behind The Scenes</span>
-          <h3 class="member-name" style="font-size: 22px;">Pre-Stage Pep Talks</h3>
-          <p class="member-quote">"Calming each other's nerves right before presentation time."</p>
-        </div>
-      </article>
 
-      <!-- Memory 6 -->
-      <article class="member-card" style="transform: rotate(1.5deg);">
-        <div class="member-tape"></div>
-        <div class="memory-photo">
-          <!-- Photo 6 URL -->
-          <img src="" alt="Field Trips and Outdoor Adventures">
+        <!-- Photo 5 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 5"></div>
         </div>
-        <div class="member-info">
-          <span class="member-role">Events & Trips</span>
-          <h3 class="member-name" style="font-size: 22px;">Beyond The Classroom</h3>
-          <p class="member-quote">"Exploring, walking, and sharing stories after class."</p>
-        </div>
-      </article>
 
-    </section>
+        <!-- Photo 6 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 6"></div>
+        </div>
+
+        <!-- Photo 7 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 7"></div>
+        </div>
+
+        <!-- Photo 8 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 8"></div>
+        </div>
+
+        <!-- Photo 9 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 9"></div>
+        </div>
+
+        <!-- Photo 10 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 10"></div>
+        </div>
+
+        <!-- Photo 11 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 11"></div>
+        </div>
+
+        <!-- Photo 12 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 12"></div>
+        </div>
+
+        <!-- Photo 13 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 13"></div>
+        </div>
+
+        <!-- Photo 14 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 14"></div>
+        </div>
+
+        <!-- Photo 15 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 15"></div>
+        </div>
+
+        <!-- Photo 16 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 16"></div>
+        </div>
+
+        <!-- Photo 17 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 17"></div>
+        </div>
+
+        <!-- Photo 18 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 18"></div>
+        </div>
+
+        <!-- Photo 19 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 19"></div>
+        </div>
+
+        <!-- Photo 20 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 20"></div>
+        </div>
+
+        <!-- Photo 21 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 21"></div>
+        </div>
+
+        <!-- Photo 22 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 22"></div>
+        </div>
+
+        <!-- Photo 23 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 23"></div>
+        </div>
+
+        <!-- Photo 24 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 24"></div>
+        </div>
+
+        <!-- Photo 25 -->
+        <div class="polaroid-frame">
+          <div class="member-tape"></div>
+          <div class="polaroid-img"><img src="" alt="Photo 25"></div>
+        </div>
+
+      </div>
+    </div>
 
   </main>
 
