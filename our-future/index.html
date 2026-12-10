@@ -7,7 +7,6 @@
   <link rel="stylesheet" href="../style.css">
 
   <style>
-    
     .future-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -32,11 +31,10 @@
       box-shadow: 0 8px 22px rgba(48, 56, 47, 0.14);
     }
 
-    
-    .postcard-card:nth-child(even) { transform: rotate(0.8deg); }
-    .postcard-card:nth-child(odd) { transform: rotate(-0.8deg); }
+    .postcard-card:nth-child(2n) { transform: rotate(0.8deg); }
+    .postcard-card:nth-child(3n) { transform: rotate(-0.8deg); }
+    .postcard-card:nth-child(4n) { transform: rotate(0.4deg); }
 
-    
     .postcard-tape {
       position: absolute;
       top: -10px;
@@ -48,7 +46,6 @@
       transform: rotate(-3deg);
     }
 
-    
     .future-stamp {
       position: absolute;
       top: 16px;
@@ -71,7 +68,7 @@
       gap: 2px;
       border-bottom: 1px dashed var(--border-tan);
       padding-bottom: 12px;
-      padding-right: 80px; 
+      padding-right: 80px;
     }
 
     .postcard-nickname {
@@ -95,11 +92,10 @@
       color: var(--text-dark);
     }
 
-    
     .keepsake-card {
       background-color: var(--card-white);
       width: 100%;
-      padding: 40px 32px;
+      padding: 44px 36px;
       border-radius: 2px;
       box-shadow: 0 4px 16px rgba(48, 56, 47, 0.08);
       position: relative;
@@ -107,7 +103,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 16px;
+      gap: 18px;
     }
 
     @media (max-width: 768px) {
@@ -122,7 +118,6 @@
 </head>
 <body>
 
-  
   <nav class="chapter-nav">
     <div class="masthead">
       <div class="masthead-title">our journey, our story</div>
@@ -140,73 +135,77 @@
     </div>
   </nav>
 
-  
   <main class="container">
 
-    
     <header class="chapter-header">
       <span class="chapter-tag">SECTION BO3DB / CHAPTER 08</span>
       <h1 class="chapter-title">Beyond This Chapter</h1>
-      <p class="chapter-subtitle">Different paths ahead, carrying the same beginnings into our careers and lives.</p>
+      <p class="chapter-subtitle">Different paths ahead, carrying the same shared beginnings into our careers and lives.</p>
     </header>
 
-    
     <section class="welcome-banner">
-      <span class="card-number">A SHARED PROMISE</span>
       <h2 class="banner-title" style="font-style: italic; font-size: 26px;">
-        "No matter how far our ambitions take us, Section BO3DB remains where our roots were planted."
+        "Unity isn’t about being together — it’s about growing together, and never pulling anyone behind as you climb."
       </h2>
-      <p class="banner-text">
-        We look forward to graduation day, entering our chosen industries, and celebrating each other's successes years from now.
-      </p>
     </section>
 
-    
     <div style="width: 100%;">
       <span class="card-number">INDIVIDUAL ASPIRATIONS</span>
       <h2 class="card-heading" style="font-size: 30px; margin: 4px 0 24px 0;">Postcards to Tomorrow</h2>
 
       <div class="future-grid">
 
-        
         <article class="postcard-card">
           <div class="postcard-tape"></div>
           <div class="future-stamp">TIME CAPSULE</div>
-          
           <div class="postcard-author">
-            <span class="postcard-nickname">"Topheing"</span>
-            <h2 class="postcard-name">Guiao, Christopher</h2>
+            <span class="postcard-nickname">"Belle"</span>
+            <h2 class="postcard-name">Jesebelle L. Panganduyon</h2>
           </div>
-
           <p class="postcard-message">
-            Leader ng wonder pets
-            <br><br>
-            Test, TEST
+            My future goal is to graduate and find a good job that will help me build a stable future. I want to support my family and give back to them for all their love and sacrifices. When I am able, I also hope to help people who are in need. Someday, I would like to work and live in another country to explore new opportunities and experience a different way of life. For now, I will focus on my studies and do my best to reach these goals.
           </p>
         </article>
-        
+
+        <article class="postcard-card">
+          <div class="postcard-tape"></div>
+          <div class="future-stamp">TIME CAPSULE</div>
+          <div class="postcard-author">
+            <h2 class="postcard-name">Angelica Jane Peras</h2>
+          </div>
+          <p class="postcard-message">
+            Being part of this section taught me that school is not just about academics but also about building friendships, understanding others, and learning valuable lessons in life. I have grown as a student and as an individual by learning to be more patient, responsible, and understanding, especially during challenging times. One of my most memorable experiences with my classmates is the simple moments we shared, the laughter, teamwork, and even the struggles that brought us closer together. To my section, thank you for being part of my journey and for giving me memories that I will always carry with me. I hope we all achieve our dreams and never forget the people, lessons, and experiences that helped us become who we are today.
+          </p>
+        </article>
+
+        <article class="postcard-card">
+          <div class="postcard-tape"></div>
+          <div class="future-stamp">TIME CAPSULE</div>
+          <div class="postcard-author">
+            <span class="postcard-nickname">"Yana"</span>
+            <h2 class="postcard-name">Llana Gail F. Gloriba</h2>
+          </div>
+          <p class="postcard-message">
+            My future goal is simple, to be a successful lawyer and make my papa proud of me every single day. First, I will provide everything my family needs so they may live comfortably, happily, and without worry. Once they are well cared for, I will chase my dream of becoming an international violinist. I will play melodies that tell the story of my journey, each note a reflection of the struggles and victories that shaped the harmony of my life.
+          </p>
+        </article>
 
       </div>
     </div>
 
-    
     <section class="keepsake-card">
       <div class="paper-tape" style="top: -12px; left: 50%; transform: translateX(-50%) rotate(1deg);"></div>
-      
-      <span class="card-number">test</span>
+      <span class="card-number">A CLOSING NOTE ON OUR JOURNEY</span>
       <h2 class="card-heading" style="font-size: 32px; max-width: 700px;">
-        Not an Ending, Pa-end palang
+        Closing
       </h2>
-      
-      <p class="card-desc" style="max-width: 780px; font-size: 15px; line-height: 1.85;">
-        test ulit
-        <br><br>
-        BO3DB sakalam, joke.</p>
+      <p class="card-desc" style="max-width: 820px; font-size: 15.5px; line-height: 1.85;">
+        As we reach the end of this semester, we’ve come to know each other so much more deeply, building precious memories together and rising above every challenge that came our way. But our journey as DB doesn’t end here. We will keep moving forward in this fight, lifting one another up every step of the way. Just as we always say "walang hilaan pababa." We will dream together, and we will achieve our dreams together. May our bond stay strong, and may we stay side by side until the very end.
+      </p>
     </section>
 
   </main>
 
-  
   <footer class="closing-note">
     <h2 class="footer-title">Every individual has a story. Together, we create a legacy.</h2>
     <p class="footer-subtitle">MADE OF MEMORIES, HELD TOGETHER BY BO3DB.</p>
