@@ -5,9 +5,124 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Our Future — Beyond This Chapter</title>
   <link rel="stylesheet" href="../style.css">
+
+  <style>
+    
+    .future-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+      width: 100%;
+    }
+
+    .postcard-card {
+      background-color: var(--card-white);
+      padding: 30px 24px 26px 24px;
+      border-radius: 2px;
+      box-shadow: 0 4px 14px rgba(48, 56, 47, 0.08);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .postcard-card:hover {
+      transform: translateY(-4px) rotate(0deg) !important;
+      box-shadow: 0 8px 22px rgba(48, 56, 47, 0.14);
+    }
+
+    
+    .postcard-card:nth-child(even) { transform: rotate(0.8deg); }
+    .postcard-card:nth-child(odd) { transform: rotate(-0.8deg); }
+
+    
+    .postcard-tape {
+      position: absolute;
+      top: -10px;
+      left: 36px;
+      width: 70px;
+      height: 20px;
+      background-color: var(--tape-tan);
+      opacity: 0.85;
+      transform: rotate(-3deg);
+    }
+
+    
+    .future-stamp {
+      position: absolute;
+      top: 16px;
+      right: 18px;
+      border: 1.5px dashed var(--accent-terracotta);
+      padding: 4px 8px;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-terracotta);
+      transform: rotate(4deg);
+      border-radius: 2px;
+      opacity: 0.85;
+    }
+
+    .postcard-author {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      border-bottom: 1px dashed var(--border-tan);
+      padding-bottom: 12px;
+      padding-right: 80px; 
+    }
+
+    .postcard-nickname {
+      font-family: "Patrick Hand", cursive, sans-serif;
+      font-size: 19px;
+      color: var(--accent-terracotta);
+      line-height: 1;
+    }
+
+    .postcard-name {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 26px;
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.15;
+    }
+
+    .postcard-message {
+      font-size: 14.5px;
+      line-height: 1.8;
+      color: var(--text-dark);
+    }
+
+    
+    .keepsake-card {
+      background-color: var(--card-white);
+      width: 100%;
+      padding: 40px 32px;
+      border-radius: 2px;
+      box-shadow: 0 4px 16px rgba(48, 56, 47, 0.08);
+      position: relative;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    @media (max-width: 768px) {
+      .future-grid {
+        grid-template-columns: 1fr;
+      }
+      .keepsake-card {
+        padding: 30px 20px;
+      }
+    }
+  </style>
 </head>
 <body>
 
+  
   <nav class="chapter-nav">
     <div class="masthead">
       <div class="masthead-title">our journey, our story</div>
@@ -25,39 +140,74 @@
     </div>
   </nav>
 
+  
   <main class="container">
+
+    
     <header class="chapter-header">
       <span class="chapter-tag">SECTION BO3DB / CHAPTER 08</span>
       <h1 class="chapter-title">Beyond This Chapter</h1>
-      <p class="chapter-subtitle">Different paths ahead. The same beginnings to carry with us into our careers and lives.</p>
+      <p class="chapter-subtitle">Different paths ahead, carrying the same beginnings into our careers and lives.</p>
     </header>
 
+    
     <section class="welcome-banner">
-      <span class="card-number">A PROMISE TO OURSELVES</span>
-      <h2 class="banner-title">"Wherever our careers take us, Section BO3DB remains where our foundation was built."</h2>
+      <span class="card-number">A SHARED PROMISE</span>
+      <h2 class="banner-title" style="font-style: italic; font-size: 26px;">
+        "No matter how far our ambitions take us, Section BO3DB remains where our roots were planted."
+      </h2>
+      <p class="banner-text">
+        We look forward to graduation day, entering our chosen industries, and celebrating each other's successes years from now.
+      </p>
     </section>
 
-    <div class="chapters-grid">
-      <div class="chapter-card card-white">
-        <span class="card-number">CAREER PATHS</span>
-        <h3 class="card-heading">Diverse Aspirations</h3>
-        <p class="card-desc">Future developers, business leaders, researchers, and creative innovators ready to leave a positive mark on the world.</p>
-      </div>
+    
+    <div style="width: 100%;">
+      <span class="card-number">INDIVIDUAL ASPIRATIONS</span>
+      <h2 class="card-heading" style="font-size: 30px; margin: 4px 0 24px 0;">Postcards to Tomorrow</h2>
 
-      <div class="chapter-card card-sage">
-        <span class="card-number">OUR SHARED WISH</span>
-        <h3 class="card-heading">Staying Connected</h3>
-        <p class="card-desc">Years from now, may we look back at this digital scrapbook and smile knowing our friendship stood the test of time and distance.</p>
-      </div>
+      <div class="future-grid">
 
-      <div class="chapter-card card-white">
-        <span class="card-number">THE FINAL CHAPTER</span>
-        <h3 class="card-heading">Closing Pledge</h3>
-        <p class="card-desc">We close this chapter not with an end, but with excitement for every journey waiting for each member ahead.</p>
+        
+        <article class="postcard-card">
+          <div class="postcard-tape"></div>
+          <div class="future-stamp">TIME CAPSULE</div>
+          
+          <div class="postcard-author">
+            <span class="postcard-nickname">"Topheing"</span>
+            <h2 class="postcard-name">Guiao, Christopher</h2>
+          </div>
+
+          <p class="postcard-message">
+            Leader ng wonder pets
+            <br><br>
+            Test, TEST
+          </p>
+        </article>
+        
+
       </div>
     </div>
+
+    
+    <section class="keepsake-card">
+      <div class="paper-tape" style="top: -12px; left: 50%; transform: translateX(-50%) rotate(1deg);"></div>
+      
+      <span class="card-number">A CLOSING NOTE ON OUR JOURNEY</span>
+      <h2 class="card-heading" style="font-size: 32px; max-width: 700px;">
+        Not an Ending, Just a Turning Page
+      </h2>
+      
+      <p class="card-desc" style="max-width: 780px; font-size: 15px; line-height: 1.85;">
+        We started this scrapbook as strangers who happened to be enrolled under one section name. We end it as a family of resilient, creative, and passionate individuals who shared late-night cram sessions, laughter over lunch, nerve-wracking defenses, and proud milestones together.
+        <br><br>
+        Whatever road lies ahead after Section BO3DB, we step into the future with heads held high, knowing that what we learned from one another will stay with us for the rest of our lives.
+      </p>
+    </section>
+
   </main>
 
+  
   <footer class="closing-note">
     <h2 class="footer-title">Every individual has a story. Together, we create a legacy.</h2>
     <p class="footer-subtitle">MADE OF MEMORIES, HELD TOGETHER BY BO3DB.</p>
