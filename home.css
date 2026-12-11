@@ -1,17 +1,79 @@
 body {
-  background-color: #ede5d8;
-  background-image: radial-gradient(#ded4c3 1.5px, transparent 1.5px);
-  background-size: 20px 20px;
+  background: #ede6da url('https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?w=2000&auto=format&fit=crop&q=80') center center / cover no-repeat fixed;
+  position: relative;
+  overflow-x: hidden;
 }
 
 .container {
   background-color: #fcf9f2;
-  border-radius: 18px;
-  border: 1px solid #e3d8c5;
-  box-shadow: 0 18px 45px rgba(45, 35, 25, 0.16), 0 2px 6px rgba(0, 0, 0, 0.06);
-  padding: 48px 42px 60px 42px;
+  border-radius: 20px;
+  border: 1px solid #e5dccb;
+  box-shadow: 
+    0 25px 65px rgba(35, 25, 15, 0.22),
+    0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 52px 44px 64px 44px;
   position: relative;
-  margin: 36px auto 70px auto;
+  margin: 44px auto 80px auto;
+}
+
+@media (min-width: 901px) {
+  .container {
+    background-image: linear-gradient(
+      to right,
+      transparent 0%,
+      transparent calc(50% - 24px),
+      rgba(0, 0, 0, 0.02) calc(50% - 14px),
+      rgba(0, 0, 0, 0.11) 50%,
+      rgba(0, 0, 0, 0.02) calc(50% + 14px),
+      transparent calc(50% + 24px),
+      transparent 100%
+    );
+  }
+}
+
+.container::before {
+  content: "BO3DB · SEMESTER PASS\A0023-2026 · ADMIT ALL\A||| | |||| || | ||| ||";
+  position: absolute;
+  top: -42px;
+  right: 54px;
+  width: 175px;
+  height: 75px;
+  background: #fbf5eb;
+  border: 1.5px dashed #c9966b;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transform: rotate(8deg);
+  font-family: monospace;
+  font-size: 10px;
+  font-weight: 700;
+  color: #c4552b;
+  padding: 12px 14px;
+  line-height: 1.45;
+  white-space: pre;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.container::after {
+  content: "";
+  position: absolute;
+  bottom: -26px;
+  right: -18px;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #eeddbf;
+  background-image: 
+    linear-gradient(rgba(175, 145, 110, 0.4) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(175, 145, 110, 0.4) 1px, transparent 1px);
+  background-size: 7px 7px;
+  box-shadow: 
+    inset 0 0 0 12px #fcf9f2,
+    inset 0 0 0 18px #d8c29d,
+    0 10px 22px rgba(0, 0, 0, 0.22);
+  transform: rotate(25deg);
+  z-index: 20;
+  pointer-events: none;
 }
 
 .chapter-tag {
@@ -39,26 +101,26 @@ body {
 
 .chapter-subtitle {
   font-family: "Patrick Hand", cursive, sans-serif;
-  font-size: 20px;
+  font-size: 21px;
   color: #635b50;
 }
 
 .taped-photo-card {
-  background: #e57c4a;
-  padding: 14px 14px 22px 14px;
-  border-radius: 3px;
+  background: #d96236;
+  padding: 16px 16px 24px 16px;
+  border-radius: 2px;
   transform: rotate(-1.5deg);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
   position: relative;
 }
 
 .taped-photo-card::before {
   content: "";
   position: absolute;
-  top: -12px;
-  right: -10px;
-  width: 80px;
-  height: 70px;
+  top: -14px;
+  right: -12px;
+  width: 85px;
+  height: 75px;
   background-color: #eeddbf;
   background-image: 
     linear-gradient(rgba(180, 150, 110, 0.4) 1px, transparent 1px),
@@ -68,16 +130,32 @@ body {
   transform: rotate(6deg);
 }
 
+.taped-photo-card::after {
+  content: "";
+  position: absolute;
+  bottom: -12px;
+  left: -14px;
+  width: 30px;
+  height: 44px;
+  border: 3px solid #b87333;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.18);
+  transform: rotate(-25deg);
+  z-index: 15;
+  pointer-events: none;
+}
+
 .taped-photo-card .paper-tape {
   background-color: #f5eedc;
   background-image: 
     linear-gradient(rgba(175, 145, 110, 0.35) 1px, transparent 1px),
     linear-gradient(90deg, rgba(175, 145, 110, 0.35) 1px, transparent 1px);
   background-size: 8px 8px;
-  width: 90px;
-  height: 26px;
+  width: 95px;
+  height: 28px;
   opacity: 0.95;
-  top: -12px;
+  top: -14px;
   left: 36px;
   z-index: 10;
 }
@@ -93,14 +171,14 @@ body {
 }
 
 .taped-photo-card .photo-wrapper img {
-  height: 360px;
+  height: 380px;
   object-fit: cover;
   display: block;
 }
 
 .photo-caption {
   font-family: "Patrick Hand", cursive, sans-serif;
-  font-size: 22px;
+  font-size: 23px;
   color: #fffefb;
   margin-top: 10px;
 }
@@ -110,9 +188,9 @@ body {
   border: 1.5px dashed #b5c2a7;
   border-radius: 3px;
   transform: rotate(0.8deg);
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
   position: relative;
-  padding: 24px 28px;
+  padding: 26px 30px;
 }
 
 .welcome-banner::before {
@@ -120,8 +198,8 @@ body {
   position: absolute;
   top: -10px;
   right: 32px;
-  width: 80px;
-  height: 22px;
+  width: 85px;
+  height: 24px;
   background-color: #f5eedc;
   background-image: 
     linear-gradient(rgba(175, 145, 110, 0.35) 1px, transparent 1px),
@@ -138,7 +216,7 @@ body {
 
 .banner-text {
   font-family: "Patrick Hand", cursive, sans-serif;
-  font-size: 18px;
+  font-size: 19px;
   line-height: 1.5;
   color: #3b4236;
 }
@@ -192,8 +270,8 @@ body {
   position: absolute;
   top: -8px;
   left: 20px;
-  width: 50px;
-  height: 16px;
+  width: 52px;
+  height: 18px;
   background-color: #f5eedc;
   background-image: 
     linear-gradient(rgba(175, 145, 110, 0.3) 1px, transparent 1px),
@@ -224,6 +302,10 @@ body {
   .container {
     padding: 30px 18px;
     margin: 20px auto;
+  }
+  .container::before,
+  .container::after {
+    display: none;
   }
   .taped-photo-card .photo-wrapper img {
     height: 240px;
