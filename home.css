@@ -1,7 +1,13 @@
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
 body {
   background: #ede6da url('https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=2000&auto=format&fit=crop&q=80') center center / cover no-repeat fixed;
   position: relative;
-  overflow-x: hidden;
 }
 
 .container {
@@ -13,7 +19,10 @@ body {
     0 4px 12px rgba(0, 0, 0, 0.08);
   padding: 52px 44px 64px 44px;
   position: relative;
-  margin: 44px auto 80px auto;
+  width: 95%;
+  max-width: 1100px;
+  margin: 36px auto 70px auto;
+  box-sizing: border-box;
 }
 
 @media (min-width: 901px) {
@@ -35,7 +44,7 @@ body {
   content: "BO3DB · SEMESTER PASS\A0023-2026 · ADMIT ALL\A||| | |||| || | ||| ||";
   position: absolute;
   top: -42px;
-  right: 54px;
+  right: 40px;
   width: 175px;
   height: 75px;
   background: #fbf5eb;
@@ -57,10 +66,10 @@ body {
 .container::after {
   content: "";
   position: absolute;
-  bottom: -26px;
-  right: -18px;
-  width: 68px;
-  height: 68px;
+  bottom: -20px;
+  right: 10px;
+  width: 64px;
+  height: 64px;
   border-radius: 50%;
   background: #eeddbf;
   background-image: 
@@ -112,13 +121,14 @@ body {
   transform: rotate(-1.5deg);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
   position: relative;
+  z-index: 5;
 }
 
 .taped-photo-card::before {
   content: "";
   position: absolute;
   top: -14px;
-  right: -12px;
+  right: -8px;
   width: 85px;
   height: 75px;
   background-color: #eeddbf;
@@ -134,7 +144,7 @@ body {
   content: "";
   position: absolute;
   bottom: -12px;
-  left: -14px;
+  left: -10px;
   width: 30px;
   height: 44px;
   border: 3px solid #b87333;
@@ -233,8 +243,9 @@ body {
 
 .chapters-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  grid-template-columns: repeat(2, 1fr);
   gap: 24px;
+  width: 100%;
 }
 
 .chapter-card {
@@ -298,14 +309,40 @@ body {
   line-height: 1.5;
 }
 
+/* Card 08 fills both columns completely so the right side is not empty */
+.chapters-grid .chapter-card:last-child {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.chapters-grid .chapter-card:last-child .card-heading,
+.chapters-grid .chapter-card:last-child .card-number,
+.chapters-grid .chapter-card:last-child .card-desc {
+  text-align: center;
+  margin: 0 auto;
+}
+
 @media (max-width: 768px) {
   .container {
+    width: 95%;
     padding: 30px 18px;
     margin: 20px auto;
   }
   .container::before,
   .container::after {
     display: none;
+  }
+  .chapters-grid {
+    grid-template-columns: 1fr;
+  }
+  .chapters-grid .chapter-card:last-child {
+    grid-column: auto;
+    text-align: left;
+  }
+  .chapters-grid .chapter-card:last-child .card-heading,
+  .chapters-grid .chapter-card:last-child .card-number,
+  .chapters-grid .chapter-card:last-child .card-desc {
+    text-align: left;
   }
   .taped-photo-card .photo-wrapper img {
     height: 240px;
