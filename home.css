@@ -6,17 +6,17 @@ html, body {
 }
 
 body {
-  background: #ede6da url('https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=2000&auto=format&fit=crop&q=80') center center / cover no-repeat fixed;
+  background: #d8ecec url('https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=2000&auto=format&fit=crop&q=80') center center / cover no-repeat fixed;
   position: relative;
 }
 
 .container {
-  background-color: #fcf9f2;
+  background-color: #f4fbfb;
   border-radius: 20px;
-  border: 1px solid #e5dccb;
+  border: 1px solid #c6e2e4;
   box-shadow: 
-    0 25px 65px rgba(35, 25, 15, 0.22),
-    0 4px 12px rgba(0, 0, 0, 0.08);
+    0 25px 65px rgba(12, 45, 52, 0.22),
+    0 4px 12px rgba(0, 75, 85, 0.08);
   padding: 52px 44px 64px 44px;
   position: relative;
   width: 95%;
@@ -31,9 +31,9 @@ body {
       to right,
       transparent 0%,
       transparent calc(50% - 24px),
-      rgba(0, 0, 0, 0.02) calc(50% - 14px),
-      rgba(0, 0, 0, 0.11) 50%,
-      rgba(0, 0, 0, 0.02) calc(50% + 14px),
+      rgba(0, 128, 140, 0.03) calc(50% - 14px),
+      rgba(0, 105, 115, 0.11) 50%,
+      rgba(0, 128, 140, 0.03) calc(50% + 14px),
       transparent calc(50% + 24px),
       transparent 100%
     );
@@ -47,15 +47,15 @@ body {
   right: 40px;
   width: 175px;
   height: 75px;
-  background: #fbf5eb;
-  border: 1.5px dashed #c9966b;
+  background: #eaf7f7;
+  border: 1.5px dashed #5aa8b0;
   border-radius: 4px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 4px 12px rgba(12, 55, 62, 0.12);
   transform: rotate(8deg);
   font-family: monospace;
   font-size: 10px;
   font-weight: 700;
-  color: #c4552b;
+  color: #0e7c86;
   padding: 12px 14px;
   line-height: 1.45;
   white-space: pre;
@@ -71,22 +71,22 @@ body {
   width: 64px;
   height: 64px;
   border-radius: 50%;
-  background: #eeddbf;
+  background: #cce8e8;
   background-image: 
-    linear-gradient(rgba(175, 145, 110, 0.4) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(175, 145, 110, 0.4) 1px, transparent 1px);
+    linear-gradient(rgba(65, 145, 155, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(65, 145, 155, 0.35) 1px, transparent 1px);
   background-size: 7px 7px;
   box-shadow: 
-    inset 0 0 0 12px #fcf9f2,
-    inset 0 0 0 18px #d8c29d,
-    0 10px 22px rgba(0, 0, 0, 0.22);
+    inset 0 0 0 12px #f4fbfb,
+    inset 0 0 0 18px #8bc7ce,
+    0 10px 22px rgba(12, 55, 62, 0.2);
   transform: rotate(25deg);
   z-index: 20;
   pointer-events: none;
 }
 
 .chapter-tag {
-  color: #d96236;
+  color: #008b99;
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -97,29 +97,29 @@ body {
   display: inline-block;
   width: 14px;
   height: 10px;
-  background: #d96236;
+  background: #008b99;
   border-radius: 1px;
 }
 
 .chapter-title {
   font-family: "Cormorant Garamond", serif;
   font-weight: 700;
-  color: #2b2b27;
+  color: #163338;
   letter-spacing: -0.01em;
 }
 
 .chapter-subtitle {
   font-family: "Patrick Hand", cursive, sans-serif;
   font-size: 21px;
-  color: #635b50;
+  color: #46686e;
 }
 
 .taped-photo-card {
-  background: #d96236;
+  background: #1798a6;
   padding: 16px 16px 24px 16px;
   border-radius: 2px;
   transform: rotate(-1.5deg);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+  box-shadow: 0 6px 18px rgba(12, 55, 62, 0.16);
   position: relative;
   z-index: 5;
 }
@@ -131,10 +131,10 @@ body {
   right: -8px;
   width: 85px;
   height: 75px;
-  background-color: #eeddbf;
+  background-color: #d6eeee;
   background-image: 
-    linear-gradient(rgba(180, 150, 110, 0.4) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(180, 150, 110, 0.4) 1px, transparent 1px);
+    linear-gradient(rgba(75, 155, 165, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(75, 155, 165, 0.35) 1px, transparent 1px);
   background-size: 8px 8px;
   z-index: 1;
   transform: rotate(6deg);
@@ -147,20 +147,20 @@ body {
   left: -10px;
   width: 30px;
   height: 44px;
-  border: 3px solid #b87333;
+  border: 3px solid #2b7a85;
   border-radius: 6px;
   background: transparent;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 4px 8px rgba(12, 55, 62, 0.18);
   transform: rotate(-25deg);
   z-index: 15;
   pointer-events: none;
 }
 
 .taped-photo-card .paper-tape {
-  background-color: #f5eedc;
+  background-color: #e6f5f5;
   background-image: 
-    linear-gradient(rgba(175, 145, 110, 0.35) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(175, 145, 110, 0.35) 1px, transparent 1px);
+    linear-gradient(rgba(85, 160, 170, 0.3) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(85, 160, 170, 0.3) 1px, transparent 1px);
   background-size: 8px 8px;
   width: 95px;
   height: 28px;
@@ -171,10 +171,10 @@ body {
 }
 
 .taped-photo-card .photo-wrapper {
-  background: #fffefb;
+  background: #ffffff;
   padding: 12px 12px 0 12px;
   height: auto;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 2px 8px rgba(12, 55, 62, 0.12);
   position: relative;
   z-index: 2;
   border-radius: 1px;
@@ -189,16 +189,16 @@ body {
 .photo-caption {
   font-family: "Patrick Hand", cursive, sans-serif;
   font-size: 23px;
-  color: #fffefb;
+  color: #ffffff;
   margin-top: 10px;
 }
 
 .welcome-banner {
-  background: #ebf0e4;
-  border: 1.5px dashed #b5c2a7;
+  background: #e1f3f3;
+  border: 1.5px dashed #82c4ca;
   border-radius: 3px;
   transform: rotate(0.8deg);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 12px rgba(12, 55, 62, 0.06);
   position: relative;
   padding: 26px 30px;
 }
@@ -210,10 +210,10 @@ body {
   right: 32px;
   width: 85px;
   height: 24px;
-  background-color: #f5eedc;
+  background-color: #d6eeee;
   background-image: 
-    linear-gradient(rgba(175, 145, 110, 0.35) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(175, 145, 110, 0.35) 1px, transparent 1px);
+    linear-gradient(rgba(85, 160, 170, 0.3) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(85, 160, 170, 0.3) 1px, transparent 1px);
   background-size: 8px 8px;
   transform: rotate(2deg);
 }
@@ -221,22 +221,22 @@ body {
 .banner-title {
   font-family: "Cormorant Garamond", serif;
   font-weight: 700;
-  color: #2b2b27;
+  color: #163338;
 }
 
 .banner-text {
   font-family: "Patrick Hand", cursive, sans-serif;
   font-size: 19px;
   line-height: 1.5;
-  color: #3b4236;
+  color: #294b52;
 }
 
 .section-headline {
   font-family: "Cormorant Garamond", serif;
   font-size: 34px;
   font-weight: 700;
-  color: #2b2b27;
-  border-bottom: 2px dashed #ded2bd;
+  color: #163338;
+  border-bottom: 2px dashed #a8d5d9;
   padding-bottom: 12px;
   width: 100%;
 }
@@ -250,9 +250,9 @@ body {
 
 .chapter-card {
   position: relative;
-  background: #fffefb;
-  border: 1px solid #ebd9c2;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  background: #ffffff;
+  border: 1px solid #bfe2e5;
+  box-shadow: 0 4px 10px rgba(12, 55, 62, 0.06);
   border-radius: 3px;
   padding: 22px;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -260,7 +260,7 @@ body {
 
 .chapter-card:hover {
   transform: translateY(-4px) rotate(0.5deg);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 18px rgba(0, 115, 128, 0.14);
 }
 
 .chapter-card:nth-child(2n) { transform: rotate(0.8deg); }
@@ -268,12 +268,12 @@ body {
 .chapter-card:nth-child(4n) { transform: rotate(0.4deg); }
 
 .chapter-card.card-sage {
-  background-color: #f1f4ed;
-  border-color: #d8e0d0;
+  background-color: #e6f5f5;
+  border-color: #b4dce0;
 }
 
 .chapter-card.card-white {
-  background-color: #fffefb;
+  background-color: #ffffff;
 }
 
 .chapter-card::after {
@@ -283,16 +283,16 @@ body {
   left: 20px;
   width: 52px;
   height: 18px;
-  background-color: #f5eedc;
+  background-color: #d6eeee;
   background-image: 
-    linear-gradient(rgba(175, 145, 110, 0.3) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(175, 145, 110, 0.3) 1px, transparent 1px);
+    linear-gradient(rgba(85, 160, 170, 0.3) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(85, 160, 170, 0.3) 1px, transparent 1px);
   background-size: 6px 6px;
   opacity: 0.9;
 }
 
 .card-number {
-  color: #d96236;
+  color: #008b99;
   font-weight: 700;
 }
 
@@ -300,12 +300,12 @@ body {
   font-family: "Cormorant Garamond", serif;
   font-size: 24px;
   font-weight: 700;
-  color: #2b2b27;
+  color: #163338;
 }
 
 .card-desc {
   font-size: 13.5px;
-  color: #555047;
+  color: #3f5e63;
   line-height: 1.5;
 }
 
