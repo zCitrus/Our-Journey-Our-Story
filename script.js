@@ -1,33 +1,42 @@
-document.addEventListener('DOMContentLoaded', () => {
-  
-  const overlay = document.createElement('div');
-  overlay.id = 'lightbox-overlay';
-  overlay.innerHTML = `
-    <span id="lightbox-close">&times;</span>
-    <img id="lightbox-img" src="" alt="Full view">
-  `;
-  document.body.appendChild(overlay);
+(function () {
+  function initLightbox() {
+    if (document.getElementById('lightbox-overlay')) return;
 
-  const lightboxImg = overlay.querySelector('#lightbox-img');
+    var overlay = document.createElement('div');
+    overlay.id = 'lightbox-overlay';
+    overlay.innerHTML = '<span id="lightbox-close">&times;</span><img id="lightbox-img" src="" alt="">';
+    document.body.appendChild(overlay);
 
-  
-  document.querySelectorAll('img').forEach(img => {
-    img.addEventListener('click', (e) => {
-      
-      if (!img.src || img.src === window.location.href) return;
-      
-      lightboxImg.src = img.src;
-      overlay.classList.add('active');
+    var imgView = overlay.querySelector('#lightbox-img');
+
+    document.addEventListener('click', function (e) {
+      var target = e.target;
+      if (target && target.tagName === 'IMG' && target.id !== 'lightbox-img') {
+        var src = target.getAttribute('src');
+        if (!src || src.trim() === '') return;
+        e.preventDefault();
+        e.stopPropagation();
+        imgView.src = target.src;
+        overlay.classList.add('active');
+      }
+    }, true);
+
+    overlay.addEventListener('click', function () {
+      overlay.classList.remove('active');
+      imgView.src = '';
     });
-  });
 
-  
-  overlay.addEventListener('click', () => {
-    overlay.classList.remove('active');
-  });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        overlay.classList.remove('active');
+        imgView.src = '';
+      }
+    });
+  }
 
-  
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') overlay.classList.remove('active');
-  });
-});
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initLightbox);
+  } else {
+    initLightbox();
+  }
+})();
