@@ -1,0 +1,231 @@
+body {
+  background-color: #ede5d8;
+  background-image: radial-gradient(#ded4c3 1.5px, transparent 1.5px);
+  background-size: 20px 20px;
+}
+
+.container {
+  background-color: #fcf9f2;
+  border-radius: 18px;
+  border: 1px solid #e3d8c5;
+  box-shadow: 0 18px 45px rgba(45, 35, 25, 0.16), 0 2px 6px rgba(0, 0, 0, 0.06);
+  padding: 48px 42px 60px 42px;
+  position: relative;
+  margin: 36px auto 70px auto;
+}
+
+.chapter-tag {
+  color: #d96236;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chapter-tag::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 10px;
+  background: #d96236;
+  border-radius: 1px;
+}
+
+.chapter-title {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+  color: #2b2b27;
+  letter-spacing: -0.01em;
+}
+
+.chapter-subtitle {
+  font-family: "Patrick Hand", cursive, sans-serif;
+  font-size: 20px;
+  color: #635b50;
+}
+
+.taped-photo-card {
+  background: #e57c4a;
+  padding: 14px 14px 22px 14px;
+  border-radius: 3px;
+  transform: rotate(-1.5deg);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.taped-photo-card::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  right: -10px;
+  width: 80px;
+  height: 70px;
+  background-color: #eeddbf;
+  background-image: 
+    linear-gradient(rgba(180, 150, 110, 0.4) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(180, 150, 110, 0.4) 1px, transparent 1px);
+  background-size: 8px 8px;
+  z-index: 1;
+  transform: rotate(6deg);
+}
+
+.taped-photo-card .paper-tape {
+  background-color: #f5eedc;
+  background-image: 
+    linear-gradient(rgba(175, 145, 110, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(175, 145, 110, 0.35) 1px, transparent 1px);
+  background-size: 8px 8px;
+  width: 90px;
+  height: 26px;
+  opacity: 0.95;
+  top: -12px;
+  left: 36px;
+  z-index: 10;
+}
+
+.taped-photo-card .photo-wrapper {
+  background: #fffefb;
+  padding: 12px 12px 0 12px;
+  height: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  position: relative;
+  z-index: 2;
+  border-radius: 1px;
+}
+
+.taped-photo-card .photo-wrapper img {
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-caption {
+  font-family: "Patrick Hand", cursive, sans-serif;
+  font-size: 22px;
+  color: #fffefb;
+  margin-top: 10px;
+}
+
+.welcome-banner {
+  background: #ebf0e4;
+  border: 1.5px dashed #b5c2a7;
+  border-radius: 3px;
+  transform: rotate(0.8deg);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  position: relative;
+  padding: 24px 28px;
+}
+
+.welcome-banner::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  right: 32px;
+  width: 80px;
+  height: 22px;
+  background-color: #f5eedc;
+  background-image: 
+    linear-gradient(rgba(175, 145, 110, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(175, 145, 110, 0.35) 1px, transparent 1px);
+  background-size: 8px 8px;
+  transform: rotate(2deg);
+}
+
+.banner-title {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+  color: #2b2b27;
+}
+
+.banner-text {
+  font-family: "Patrick Hand", cursive, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #3b4236;
+}
+
+.section-headline {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 34px;
+  font-weight: 700;
+  color: #2b2b27;
+  border-bottom: 2px dashed #ded2bd;
+  padding-bottom: 12px;
+  width: 100%;
+}
+
+.chapters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+}
+
+.chapter-card {
+  position: relative;
+  background: #fffefb;
+  border: 1px solid #ebd9c2;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  border-radius: 3px;
+  padding: 22px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chapter-card:hover {
+  transform: translateY(-4px) rotate(0.5deg);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.chapter-card:nth-child(2n) { transform: rotate(0.8deg); }
+.chapter-card:nth-child(3n) { transform: rotate(-0.8deg); }
+.chapter-card:nth-child(4n) { transform: rotate(0.4deg); }
+
+.chapter-card.card-sage {
+  background-color: #f1f4ed;
+  border-color: #d8e0d0;
+}
+
+.chapter-card.card-white {
+  background-color: #fffefb;
+}
+
+.chapter-card::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 20px;
+  width: 50px;
+  height: 16px;
+  background-color: #f5eedc;
+  background-image: 
+    linear-gradient(rgba(175, 145, 110, 0.3) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(175, 145, 110, 0.3) 1px, transparent 1px);
+  background-size: 6px 6px;
+  opacity: 0.9;
+}
+
+.card-number {
+  color: #d96236;
+  font-weight: 700;
+}
+
+.card-heading {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #2b2b27;
+}
+
+.card-desc {
+  font-size: 13.5px;
+  color: #555047;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 30px 18px;
+    margin: 20px auto;
+  }
+  .taped-photo-card .photo-wrapper img {
+    height: 240px;
+  }
+}
